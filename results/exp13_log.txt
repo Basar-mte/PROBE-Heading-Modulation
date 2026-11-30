@@ -1,0 +1,38 @@
+r=2.0 ukf      dither=False body=True  dropout   3.8s settled 0.370  at reacq 0.367  [212s]
+r=1.0 ukf      dither=True  body=True  dropout   1.9s settled 0.123  at reacq 0.113  [215s]
+r=1.0 ukf      dither=False body=True  dropout   1.9s settled 0.123  at reacq 0.118  [215s]
+r=1.0 ukf_pos  dither=True  body=True  dropout   1.9s settled 0.056  at reacq 0.088  [239s]
+r=1.0 ukf_pos  dither=False body=True  dropout   1.9s settled 0.051  at reacq 0.084  [242s]
+r=2.0 ukf      dither=True  body=True  dropout   3.8s settled 0.301  at reacq 0.294  [392s]
+r=2.0 ukf_pos  dither=False body=True  dropout   3.8s settled 0.156  at reacq 0.209  [409s]
+r=3.0 ukf      dither=False body=True  dropout   5.8s settled 0.868  at reacq 0.866  [410s]
+r=2.0 ukf_pos  dither=True  body=True  dropout   3.8s settled 0.143  at reacq 0.212  [411s]
+r=3.0 ukf      dither=True  body=True  dropout   5.8s settled 0.693  at reacq 0.686  [411s]
+r=4.5 ukf      dither=False body=True  dropout   8.5s settled 1.576  at reacq 1.573  [679s]
+r=3.0 ukf_pos  dither=False body=True  dropout   5.7s settled 0.359  at reacq 0.451  [682s]
+r=4.5 ukf      dither=True  body=True  dropout   8.7s settled 1.293  at reacq 1.288  [695s]
+r=3.0 ukf_pos  dither=True  body=True  dropout   5.8s settled 0.297  at reacq 0.447  [743s]
+r=4.5 ukf_pos  dither=False body=True  dropout   8.5s settled 0.691  at reacq 0.783  [755s]
+r=4.5 ukf_pos  dither=True  body=True  dropout   8.7s settled 0.597  at reacq 0.809  [1002s]
+r=1.0 ukf_pos  dither=False body=False dropout   1.9s settled 0.041  at reacq 0.072  [1005s]
+r=1.0 ukf_pos  dither=True  body=False dropout   1.9s settled 0.049  at reacq 0.067  [1010s]
+r=2.0 ukf_pos  dither=False body=False dropout   3.7s settled 0.108  at reacq 0.197  [1030s]
+r=2.0 ukf_pos  dither=True  body=False dropout   3.8s settled 0.116  at reacq 0.196  [1040s]
+r=3.0 ukf_pos  dither=False body=False dropout   5.7s settled 0.227  at reacq 0.308  [1213s]
+r=3.0 ukf_pos  dither=True  body=False dropout   5.7s settled 0.215  at reacq 0.338  [1219s]
+r=4.5 ukf_pos  dither=False body=False dropout   8.4s settled 0.413  at reacq 0.471  [1219s]
+r=4.5 ukf_pos  dither=True  body=False dropout   8.5s settled 0.419  at reacq 0.545  [1235s]
+
+paired effects of the dither (settled drift):
+  r=1.0 ukf      hold 0.123 -> dither 0.123  (+0.6 %, p=0.9037)
+  r=1.0 ukf_pos  hold 0.051 -> dither 0.056  (+10.0 %, p=0.0498)
+  r=1.0 filter effect at held course: 0.123 -> 0.051
+  r=2.0 ukf      hold 0.370 -> dither 0.301  (-18.6 %, p=0.0015)
+  r=2.0 ukf_pos  hold 0.156 -> dither 0.143  (-8.2 %, p=0.1931)
+  r=2.0 filter effect at held course: 0.370 -> 0.156
+  r=3.0 ukf      hold 0.868 -> dither 0.693  (-20.2 %, p=0.0002)
+  r=3.0 ukf_pos  hold 0.359 -> dither 0.297  (-17.4 %, p=0.0069)
+  r=3.0 filter effect at held course: 0.868 -> 0.359
+  r=4.5 ukf      hold 1.576 -> dither 1.293  (-17.9 %, p=0.0032)
+  r=4.5 ukf_pos  hold 0.691 -> dither 0.597  (-13.5 %, p=0.1479)
+  r=4.5 filter effect at held course: 1.576 -> 0.691

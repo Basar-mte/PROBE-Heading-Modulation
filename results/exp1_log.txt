@@ -1,0 +1,28 @@
+hover                    dir   29.90 deg  |w| 0.791  b 0.190  k 0.146  r 1.00 cm  rho 1.000  eigF6 min -1.00e-12 / 1.48e-12
+straight 0.7 m/s         dir   27.45 deg  |w| 0.746  b 0.190  k 0.150  r 1.00 cm  rho 1.000  eigF6 min 8.82e-13 / 1.69e-12
+lateral 0.3 m/s          dir   28.36 deg  |w| 0.733  b 0.190  k 0.146  r 1.00 cm  rho 1.000  eigF6 min -1.00e-12 / 4.46e-12
+rotation 0.5 rad/s       dir    6.02 deg  |w| 0.556  b 0.110  k 0.113  r 1.00 cm  rho 0.841  eigF6 min 1.29e-12 / 2.13e+01
+offset turn              dir    6.07 deg  |w| 0.511  b 0.103  k 0.116  r 1.00 cm  rho 0.841  eigF6 min 9.52e-13 / 2.82e+01
+dither 15 deg            dir   14.87 deg  |w| 0.619  b 0.138  k 0.121  r 1.00 cm  rho 0.983  eigF6 min 5.24e-13 / 5.96e-02
+dither 30 deg            dir   11.91 deg  |w| 0.553  b 0.112  k 0.118  r 0.99 cm  rho 0.933  eigF6 min 8.54e-13 / 9.38e-01
+dither 60 deg            dir    7.81 deg  |w| 0.526  b 0.064  k 0.110  r 0.96 cm  rho 0.744  eigF6 min 1.18e-12 / 1.38e+01
+dither 30 deg moving     dir   12.53 deg  |w| 0.437  b 0.071  k 0.123  r 0.99 cm  rho 0.933  eigF6 min 6.27e-13 / 1.75e+00
+dither 30 + lateral      dir   13.70 deg  |w| 0.632  b 0.129  k 0.121  r 0.99 cm  rho 0.933  eigF6 min 1.39e-02 / 7.89e-01
+direction CRLB (no prior) vs closed form: max rel error over A: 0.000%
+rho-law sinusoid 30deg             rho 0.933  FIM var 0.0533  closed 0.0533  ratio 1.0000
+rho-law triangle 30deg             rho 0.955  FIM var 0.0788  closed 0.0788  ratio 1.0000
+rho-law square 30deg               rho 0.866  FIM var 0.0278  closed 0.0278  ratio 1.0000
+rho-law random walk                rho 0.915  FIM var 0.0424  closed 0.0424  ratio 1.0000
+rho-law slow rotation 0.3 rad/s    rho 0.941  FIM var 0.0607  closed 0.0607  ratio 1.0000
+rho-law full rotation              rho 0.000  FIM var 0.0069  closed 0.0069  ratio 1.0000
+tau_w   0.5s: Pw asym 0.0910 (closed 0.1470)  knee 0.030 Hz  Pw at 0.03Hz 0.0960   [30s]
+tau_w   1.0s: Pw asym 0.0729 (closed 0.1332)  knee 0.090 Hz  Pw at 0.03Hz 0.0811   [61s]
+tau_w   2.0s: Pw asym 0.0567 (closed 0.1159)  knee 0.139 Hz  Pw at 0.03Hz 0.0700   [92s]
+tau_w   4.0s: Pw asym 0.0433 (closed 0.0970)  knee 0.139 Hz  Pw at 0.03Hz 0.0614   [123s]
+tau_w   8.0s: Pw asym 0.0328 (closed 0.0787)  knee 0.112 Hz  Pw at 0.03Hz 0.0502   [156s]
+tau_w  16.0s: Pw asym 0.0247 (closed 0.0626)  knee 0.112 Hz  Pw at 0.03Hz 0.0371   [188s]
+priced optimum c=0.05: ['0.646', '0.646', '0.519', '0.417', '0.417', '0.335']
+priced optimum c=0.2: ['0.335', '0.417', '0.335', '0.335', '0.269', '0.216']
+priced optimum c=0.8: ['0.058', '0.216', '0.216', '0.216', '0.173', '0.173']
+saved C:\Users\mabas\OneDrive - Padakhep Manabik Unnayan Kendra\Desktop\Research\Drone with RL\experiments\..\results\exp1_information.json
+exit 0

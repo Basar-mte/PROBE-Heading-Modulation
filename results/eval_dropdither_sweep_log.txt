@@ -1,0 +1,5 @@
+dropdither_A60                 n=192  ret   -60.10  yaw dev  10.9 deg  probe cost 0.084  drift 0.870 [0.687,1.059] m  path RMS 0.561  w err 0.406  probing 0.09  n_drop 1.30  [1549s]
+dropdither_A75                 n=192  ret   -56.31  yaw dev  13.3 deg  probe cost 0.118  drift 0.812 [0.643,0.997] m  path RMS 0.541  w err 0.404  probing 0.09  n_drop 1.28  [875s]
+dropdither_A90                 n=192  ret   -42.33  yaw dev  15.6 deg  probe cost 0.149  drift 0.741 [0.602,0.887] m  path RMS 0.486  w err 0.403  probing 0.09  n_drop 1.28  [833s]
+dropdither_A105                n=192  ret   -37.68  yaw dev  17.8 deg  probe cost 0.182  drift 0.635 [0.509,0.758] m  path RMS 0.450  w err 0.401  probing 0.09  n_drop 1.27  [753s]
+dropdither_A120                n=192  ret   -43.29  yaw dev  20.2 deg  probe cost 0.228  drift 0.648 [0.510,0.785] m  path RMS 0.440  w err 0.401  probing 0.09  n_drop 1.34  [705s]

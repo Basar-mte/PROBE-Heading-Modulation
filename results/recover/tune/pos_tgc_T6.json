@@ -1,0 +1,1 @@
+{"name": "pos_tgc_T6", "task": {"name": "pos_tgc_T6", "est": "pos", "pol": "never", "probe": {"mode": "tgc", "T_on": 6.0}}, "loss": 29.498828742947552, "drift": 0.5869532261062603, "drift_settled": 0.45168467747860386, "path": 0.3754865495979655, "heading": 4.636146020418683, "secs": 656.0369930267334}

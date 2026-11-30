@@ -1,0 +1,5 @@
+env_lab_tworole                n=128  ret   -23.55  yaw dev  19.7 deg  probe cost 0.195  drift 0.502 [0.399,0.609] m  path RMS 0.322  w err 0.321  probing 0.11  n_drop 2.04  [149s]
+env_warehouse_tworole          n=128  ret   -71.85  yaw dev  33.1 deg  probe cost 0.432  drift 1.241 [1.118,1.384] m  path RMS 0.710  w err 0.409  probing 0.21  n_drop 1.45  [146s]
+env_forest_tworole             n=128  ret   -13.67  yaw dev  15.2 deg  probe cost 0.126  drift 0.362 [0.298,0.432] m  path RMS 0.248  w err 0.560  probing 0.08  n_drop 2.24  [535s]
+env_urban_tworole              n=128  ret  -121.86  yaw dev  23.4 deg  probe cost 0.280  drift 1.327 [1.035,1.650] m  path RMS 0.800  w err 0.708  probing 0.14  n_drop 1.52  [502s]
+env_shoreline_tworole          n=128  ret  -798.30  yaw dev  41.0 deg  probe cost 0.602  drift 2.708 [1.944,4.493] m  path RMS 1.239  w err 0.427  probing 0.33  n_drop 4.06  [509s]

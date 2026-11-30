@@ -1,0 +1,1 @@
+refaware_tuned                 n=192  ret   -39.84  yaw dev  22.0 deg  probe cost 0.233  drift 0.651 [0.524,0.788] m  path RMS 0.442  w err 0.389  probing 0.15  n_drop 1.31  [552s]

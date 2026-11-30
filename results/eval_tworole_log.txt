@@ -1,0 +1,1 @@
+tworole_tuned                  n=192  ret   -40.44  yaw dev  18.9 deg  probe cost 0.200  drift 0.689 [0.540,0.836] m  path RMS 0.459  w err 0.397  probing 0.11  n_drop 1.29  [211s]

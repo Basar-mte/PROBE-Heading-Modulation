@@ -1,0 +1,13 @@
+drag_residual  passive   dir@5s  18.7 dir@20s  19.8 NEES_w 1.26 NEES 9.0 [29s]
+drag_residual  dither30  dir@5s   7.1 dir@20s   5.1 NEES_w 1.54 NEES 10.7 [64s]
+drag_residual  never      drift 0.901 (corr 0.906) path 0.540 yaw 1.2 [138s]
+drag_residual  analytic30 drift 0.800 (corr 0.801) path 0.480 yaw 17.9 [205s]
+drag_residual_unmodelled passive   dir@5s  18.4 dir@20s  18.9 NEES_w 0.96 NEES 7.7 [233s]
+drag_residual_unmodelled dither30  dir@5s   7.5 dir@20s   5.5 NEES_w 2.00 NEES 13.1 [262s]
+drag_residual_unmodelled never      drift 0.928 (corr 0.931) path 0.548 yaw 1.2 [330s]
+drag_residual_unmodelled analytic30 drift 0.948 (corr 0.948) path 0.555 yaw 18.1 [397s]
+both           passive   dir@5s  18.7 dir@20s  19.8 NEES_w 1.27 NEES 8.9 [432s]
+both           dither30  dir@5s   7.2 dir@20s   5.1 NEES_w 1.53 NEES 10.6 [468s]
+both           never      drift 0.893 (corr 0.896) path 0.539 yaw 1.2 [532s]
+both           analytic30 drift 0.794 (corr 0.794) path 0.479 yaw 17.9 [597s]
+saved C:\Users\mabas\OneDrive - Padakhep Manabik Unnayan Kendra\Desktop\Research\Drone with RL\experiments\..\results\exp4_realism.json

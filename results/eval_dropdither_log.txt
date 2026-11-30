@@ -1,0 +1,1 @@
+dropdither_tuned               n=192  ret   -43.29  yaw dev  20.2 deg  probe cost 0.228  drift 0.648 [0.510,0.785] m  path RMS 0.440  w err 0.401  probing 0.09  n_drop 1.34  [1544s]

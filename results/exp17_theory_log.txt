@@ -1,0 +1,118 @@
+Theorem 1 and price floor ...
+{
+ "sinusoid_J0zero": {
+  "c0": 1.0231815394945444e-16,
+  "U2": 0.6415807344555977,
+  "psidot2": 2.891592957687425,
+  "product": 1.8551903335397322,
+  "closed_form": 1.8551903428547407,
+  "rms_dev_deg": 97.42966591973025
+ },
+ "uniform_rotation": {
+  "c0": 6.431098710768743e-17,
+  "U2": 1.000000002056168,
+  "psidot2": 0.9999999999999997,
+  "product": 1.0000000020561675,
+  "rms_dev_deg": 103.92304851908453
+ },
+ "triangle_pm_pi": {
+  "c0": 4.5474735088646414e-17,
+  "U2": 1.999999991775318,
+  "psidot2": 0.9999499999999997,
+  "product": 1.9998999917757285,
+  "rms_dev_deg": 103.92304871394026
+ },
+ "recip_tracker": {
+  "period": 3.52,
+  "c0": 0.10671888458498033,
+  "U2_r2": 2.076153554744327,
+  "psidot2": 13.57500000000001,
+  "product": 1.7614865316033912,
+  "rms_dev_deg": 113.67883146469512
+ },
+ "sinusoid_peak_rate": {
+  "90": {
+   "c0": 0.4720012157682348,
+   "U2_peak": 1.665097366580614,
+   "rms_dev_deg": 63.63961030678928
+  },
+  "120": {
+   "c0": 0.16979382182100766,
+   "U2_peak": 3.1661157301139258,
+   "rms_dev_deg": 84.85281374238569
+  },
+  "137.8": {
+   "c0": 0.00012362965977768,
+   "U2_peak": 3.7106177008243715,
+   "rms_dev_deg": 97.43931444750626
+  }
+ },
+ "random_balanced": {
+  "n": 132,
+  "min_product": 1.0000972010996338,
+  "median": 7.203113009492747,
+  "n_zero_net": 19,
+  "min_product_zero_net": 6.935407467467553
+ },
+ "zero_net_optimised": {
+  "harmonics": 8,
+  "best_product": 1.7153928898247521
+ },
+ "price_floor": {
+  "bound_rad2": 2.4674011002723395,
+  "bound_rms_deg": 90.0,
+  "two_point": 2.4674011002723395,
+  "three_point_a120": 2.9243272299524024
+ }
+}
+uniform rotation, Wiener residual ...
+{
+ "asymptote": [
+  {
+   "x": 10,
+   "ratio_to_hold": 0.5594612706744451,
+   "over_asymptote": 0.8391919060116675,
+   "pre_over_T3_3": 1.0161830432907135
+  },
+  {
+   "x": 20,
+   "ratio_to_hold": 0.1794401540547969,
+   "over_asymptote": 1.0766409243287813,
+   "pre_over_T3_3": 1.0197507909207255
+  },
+  {
+   "x": 40,
+   "ratio_to_hold": 0.042922619660847726,
+   "over_asymptote": 1.0301428718603454,
+   "pre_over_T3_3": 1.0011082389739343
+  },
+  {
+   "x": 80,
+   "ratio_to_hold": 0.010178332267203912,
+   "over_asymptote": 0.9771198976515755,
+   "pre_over_T3_3": 1.0008562660885987
+  },
+  {
+   "x": 160,
+   "ratio_to_hold": 0.002609874410894537,
+   "over_asymptote": 1.002191773783502,
+   "pre_over_T3_3": 1.0000040278508449
+  }
+ ],
+ "crossover_turns_exact": 1.3757146206875757,
+ "crossover_turns_asymptotic": 1.2994946687227937,
+ "crossover_s_at_4rads": 2.1609674728940784
+}
+spectral law ...
+  hold         q_eff 0.07225  DC leak 1.000  after: exact 3818.6039 pred 4541.0625  before: exact 16710.376 pred 18164.250  ratio exact 1.0000 pred 1.0000
+  dither90     q_eff 0.01640  DC leak 0.223  after: exact 990.7981 pred 1147.8839  before: exact 4279.233 pred 4591.535  ratio exact 0.2595 pred 0.2528
+  dither120    q_eff 0.00265  DC leak 0.029  after: exact 295.8869 pred 312.8093  before: exact 1232.621 pred 1251.237  ratio exact 0.0775 pred 0.0689
+  spin         q_eff 0.00018  DC leak 0.000  after: exact 164.6785 pred 162.8206  before: exact 655.072 pred 651.282  ratio exact 0.0431 pred 0.0359
+  recip_ideal  q_eff 0.00036  DC leak 0.000  after: exact 178.4820 pred 173.6500  before: exact 709.061 pred 694.600  ratio exact 0.0467 pred 0.0382
+corridor predictions ...
+  T=1.9: hold 1.000/1.000  dither90 1.108/0.821  spin 1.087/0.473  recip 0.924/0.620
+  T=3.8: hold 1.000/1.000  dither90 0.902/0.519  spin 0.649/0.256  recip 1.012/0.310
+  T=5.8: hold 1.000/1.000  dither90 0.641/0.435  spin 0.451/0.167  recip 0.498/0.202
+  T=8.5: hold 1.000/1.000  dither90 0.524/0.386  spin 0.295/0.113  recip 0.379/0.136
+  crossover (s): {'dither90': 3.0999999999999996, 'spin': 2.0999999999999996, 'recip': 3.8999999999999995}
+wrote C:\Users\mabas\OneDrive - Padakhep Manabik Unnayan Kendra\Desktop\Research\Drone with RL\results\exp17_theory.json

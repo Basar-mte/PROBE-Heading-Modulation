@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# LaTeX build logs
+paper/*.log
+paper_ast/*.log
+
+# Archives (duplicates of the submission_AST/ folders)
+*.zip
+
+# Third-party dataset: fetch with experiments/euroc_fetch.py (see README)
+data/euroc/
+
+# Manuscript (not published in this repository)
+paper/
+paper_ast/
+submission_AST/

@@ -1,0 +1,40 @@
+r=1.0 hold   scale=0.0  dropout   1.9s  settled 0.051  end err 0.308  yaw RMS 1 deg  [52s]
+r=1.0 dither scale=0.0  dropout   1.9s  settled 0.056  end err 0.303  yaw RMS 54 deg  [54s]
+r=1.0 spin   scale=0.0  dropout   1.8s  settled 0.051  end err 0.311  yaw RMS 96 deg  [54s]
+r=1.0 recip  scale=0.0  dropout   1.8s  settled 0.051  end err 0.305  yaw RMS 112 deg  [55s]
+r=2.0 hold   scale=0.0  dropout   3.8s  settled 0.156  end err 0.343  yaw RMS 1 deg  [111s]
+r=2.0 dither scale=0.0  dropout   3.8s  settled 0.143  end err 0.333  yaw RMS 61 deg  [113s]
+r=2.0 recip  scale=0.0  dropout   3.7s  settled 0.131  end err 0.333  yaw RMS 113 deg  [114s]
+r=2.0 spin   scale=0.0  dropout   3.7s  settled 0.122  end err 0.335  yaw RMS 100 deg  [115s]
+r=3.0 hold   scale=0.0  dropout   5.7s  settled 0.359  end err 0.481  yaw RMS 1 deg  [171s]
+r=3.0 dither scale=0.0  dropout   5.8s  settled 0.297  end err 0.448  yaw RMS 61 deg  [173s]
+r=3.0 spin   scale=0.0  dropout   5.8s  settled 0.255  end err 0.402  yaw RMS 103 deg  [174s]
+r=3.0 recip  scale=0.0  dropout   5.7s  settled 0.256  end err 0.393  yaw RMS 113 deg  [175s]
+r=4.5 hold   scale=0.0  dropout   8.5s  settled 0.691  end err 0.743  yaw RMS 1 deg  [233s]
+r=4.5 dither scale=0.0  dropout   8.7s  settled 0.597  end err 0.647  yaw RMS 63 deg  [233s]
+r=4.5 spin   scale=0.0  dropout   8.4s  settled 0.423  end err 0.495  yaw RMS 103 deg  [235s]
+r=4.5 recip  scale=0.0  dropout   8.4s  settled 0.412  end err 0.516  yaw RMS 114 deg  [236s]
+r=3.0 dither scale=0.005  dropout   5.8s  settled 0.298  end err 0.451  yaw RMS 62 deg  [294s]
+r=3.0 hold   scale=0.005  dropout   5.7s  settled 0.360  end err 0.482  yaw RMS 1 deg  [294s]
+r=3.0 recip  scale=0.005  dropout   5.7s  settled 0.253  end err 0.394  yaw RMS 113 deg  [296s]
+r=3.0 spin   scale=0.005  dropout   5.8s  settled 0.406  end err 1.860  yaw RMS 103 deg  [297s]
+
+paired effects against holding the course (settled drift):
+  r=1.0 dither 0.051 -> 0.056  (+10.0 %, p=0.0498)
+  r=1.0 spin   0.051 -> 0.051  (-0.2 %, p=0.9675)
+  r=1.0 recip  0.051 -> 0.051  (-0.4 %, p=0.9522)
+  r=2.0 dither 0.156 -> 0.143  (-8.2 %, p=0.1931)
+  r=2.0 spin   0.156 -> 0.122  (-21.8 %, p=0.0109)
+  r=2.0 recip  0.156 -> 0.131  (-15.6 %, p=0.0900)
+  r=3.0 dither 0.359 -> 0.297  (-17.4 %, p=0.0069)
+  r=3.0 spin   0.359 -> 0.255  (-29.0 %, p=0.0016)
+  r=3.0 recip  0.359 -> 0.256  (-28.7 %, p=0.0000)
+  r=4.5 dither 0.691 -> 0.597  (-13.5 %, p=0.1479)
+  r=4.5 spin   0.691 -> 0.423  (-38.8 %, p=0.0003)
+  r=4.5 recip  0.691 -> 0.412  (-40.3 %, p=0.0002)
+
+gyro scale factor 0.5 %, r=3 (settled drift / end error):
+  hold   settled 0.359 -> 0.360   end err 0.481 -> 0.482
+  dither settled 0.297 -> 0.298   end err 0.448 -> 0.451
+  spin   settled 0.255 -> 0.406   end err 0.402 -> 1.860
+  recip  settled 0.256 -> 0.253   end err 0.393 -> 0.394

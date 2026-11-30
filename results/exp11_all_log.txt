@@ -1,0 +1,148 @@
+code 809021d6d9ef: 73 tasks in group all
+env_lab_never                  n=192  ret   -24.15  yaw dev   1.4 deg  probe cost 0.018  drift 0.632 [0.507,0.767] m  path RMS 0.393  w err 0.344  probing 0.00  n_drop 1.74  [864s]
+done env_lab_never in 867s
+env_lab_dropdither             n=192  ret   -21.22  yaw dev  19.9 deg  probe cost 0.212  drift 0.434 [0.368,0.500] m  path RMS 0.284  w err 0.325  probing 0.09  n_drop 1.88  [866s]
+done env_lab_dropdither in 869s
+env_lab_gatedT                 n=192  ret   -23.04  yaw dev  16.2 deg  probe cost 0.155  drift 0.515 [0.416,0.621] m  path RMS 0.323  w err 0.328  probing 0.00  n_drop 1.79  [868s]
+done env_lab_gatedT in 871s
+env_lab_pos_never              n=192  ret    -6.82  yaw dev   1.4 deg  probe cost 0.018  drift 0.375 [0.305,0.445] m  path RMS 0.220  w err 0.343  probing 0.00  n_drop 1.80  [968s]
+done env_lab_pos_never in 971s
+env_lab_pos_gatedT             n=192  ret   -13.12  yaw dev  16.4 deg  probe cost 0.157  drift 0.374 [0.313,0.436] m  path RMS 0.193  w err 0.327  probing 0.00  n_drop 1.82  [974s]
+done env_lab_pos_gatedT in 977s
+env_lab_pos_dropdither         n=192  ret   -16.56  yaw dev  19.9 deg  probe cost 0.211  drift 0.343 [0.290,0.399] m  path RMS 0.193  w err 0.325  probing 0.09  n_drop 1.83  [980s]
+done env_lab_pos_dropdither in 983s
+env_warehouse_never            n=192  ret   -91.20  yaw dev   1.1 deg  probe cost 0.006  drift 1.647 [1.477,1.833] m  path RMS 0.915  w err 0.538  probing 0.00  n_drop 1.53  [630s]
+done env_warehouse_never in 632s
+env_warehouse_pos_never        n=192  ret   -65.77  yaw dev   1.1 deg  probe cost 0.006  drift 1.361 [1.222,1.522] m  path RMS 0.725  w err 0.551  probing 0.00  n_drop 2.24  [688s]
+done env_warehouse_pos_never in 691s
+env_warehouse_dropdither       n=192  ret   -82.45  yaw dev  33.9 deg  probe cost 0.452  drift 1.336 [1.185,1.491] m  path RMS 0.739  w err 0.425  probing 0.19  n_drop 1.54  [584s]
+done env_warehouse_dropdither in 587s
+env_warehouse_gatedT           n=192  ret   -79.14  yaw dev  30.4 deg  probe cost 0.369  drift 1.331 [1.193,1.473] m  path RMS 0.766  w err 0.431  probing 0.00  n_drop 1.54  [585s]
+done env_warehouse_gatedT in 588s
+env_lab_pos_dropdither_sel     n=192  ret   -12.76  yaw dev  15.5 deg  probe cost 0.142  drift 0.371 [0.306,0.439] m  path RMS 0.197  w err 0.323  probing 0.09  n_drop 1.90  [709s]
+done env_lab_pos_dropdither_sel in 711s
+env_warehouse_pos_dropdither   n=192  ret   -73.46  yaw dev  38.2 deg  probe cost 0.566  drift 1.244 [1.116,1.371] m  path RMS 0.585  w err 0.421  probing 0.23  n_drop 2.00  [649s]
+done env_warehouse_pos_dropdither in 651s
+env_warehouse_pos_gatedT       n=192  ret   -83.50  yaw dev  34.4 deg  probe cost 0.462  drift 1.325 [1.175,1.491] m  path RMS 0.637  w err 0.429  probing 0.00  n_drop 2.11  [447s]
+done env_warehouse_pos_gatedT in 449s
+env_forest_never               n=192  ret   -10.90  yaw dev   1.3 deg  probe cost 0.017  drift 0.424 [0.356,0.494] m  path RMS 0.286  w err 0.559  probing 0.00  n_drop 2.36  [397s]
+done env_forest_never in 398s
+env_forest_dropdither          n=192  ret   -15.02  yaw dev  16.1 deg  probe cost 0.139  drift 0.356 [0.304,0.410] m  path RMS 0.245  w err 0.546  probing 0.06  n_drop 2.57  [395s]
+done env_forest_dropdither in 396s
+env_warehouse_pos_dropdither_sel n=192  ret   -69.77  yaw dev  29.1 deg  probe cost 0.356  drift 1.346 [1.213,1.510] m  path RMS 0.622  w err 0.424  probing 0.23  n_drop 2.20  [447s]
+done env_warehouse_pos_dropdither_sel in 448s
+env_forest_pos_never           n=192  ret    -4.16  yaw dev   1.3 deg  probe cost 0.017  drift 0.242 [0.201,0.283] m  path RMS 0.172  w err 0.558  probing 0.00  n_drop 2.42  [457s]
+done env_forest_pos_never in 459s
+env_forest_pos_dropdither      n=192  ret   -11.99  yaw dev  16.0 deg  probe cost 0.139  drift 0.272 [0.232,0.317] m  path RMS 0.170  w err 0.545  probing 0.06  n_drop 2.53  [455s]
+done env_forest_pos_dropdither in 457s
+env_forest_gatedT              n=192  ret   -14.48  yaw dev  10.8 deg  probe cost 0.085  drift 0.376 [0.311,0.440] m  path RMS 0.268  w err 0.551  probing 0.00  n_drop 2.40  [399s]
+done env_forest_gatedT in 401s
+env_urban_never                n=192  ret  -139.52  yaw dev   1.2 deg  probe cost 0.014  drift 1.772 [1.474,2.087] m  path RMS 0.990  w err 0.732  probing 0.00  n_drop 1.31  [387s]
+done env_urban_never in 389s
+env_forest_pos_gatedT          n=192  ret    -8.26  yaw dev  10.9 deg  probe cost 0.087  drift 0.297 [0.242,0.355] m  path RMS 0.164  w err 0.551  probing 0.00  n_drop 2.40  [460s]
+done env_forest_pos_gatedT in 462s
+env_forest_pos_dropdither_sel  n=192  ret    -8.43  yaw dev  13.1 deg  probe cost 0.102  drift 0.274 [0.232,0.319] m  path RMS 0.160  w err 0.547  probing 0.06  n_drop 2.53  [461s]
+done env_forest_pos_dropdither_sel in 463s
+env_urban_dropdither           n=192  ret  -119.77  yaw dev  24.1 deg  probe cost 0.313  drift 1.306 [1.056,1.601] m  path RMS 0.747  w err 0.675  probing 0.13  n_drop 1.35  [389s]
+done env_urban_dropdither in 391s
+env_urban_pos_never            n=192  ret   -45.89  yaw dev   1.3 deg  probe cost 0.014  drift 0.990 [0.816,1.178] m  path RMS 0.559  w err 0.724  probing 0.00  n_drop 1.67  [451s]
+done env_urban_pos_never in 452s
+env_urban_gatedT               n=192  ret   -96.40  yaw dev  21.6 deg  probe cost 0.258  drift 1.332 [1.089,1.627] m  path RMS 0.732  w err 0.679  probing 0.00  n_drop 1.41  [388s]
+done env_urban_gatedT in 390s
+env_urban_pos_dropdither       n=192  ret   -52.25  yaw dev  24.8 deg  probe cost 0.329  drift 0.976 [0.802,1.164] m  path RMS 0.464  w err 0.671  probing 0.13  n_drop 1.58  [449s]
+done env_urban_pos_dropdither in 451s
+env_shoreline_never            n=192  ret -3601.37  yaw dev   1.2 deg  probe cost 0.014  drift 5.761 [4.223,7.767] m  path RMS 2.969  w err 0.474  probing 0.00  n_drop 4.06  [382s]
+done env_shoreline_never in 383s
+env_urban_pos_gatedT           n=192  ret   -38.91  yaw dev  21.8 deg  probe cost 0.260  drift 0.902 [0.753,1.074] m  path RMS 0.446  w err 0.674  probing 0.00  n_drop 1.56  [454s]
+done env_urban_pos_gatedT in 455s
+env_urban_pos_dropdither_sel   n=192  ret   -46.11  yaw dev  19.0 deg  probe cost 0.213  drift 0.989 [0.835,1.161] m  path RMS 0.503  w err 0.673  probing 0.13  n_drop 1.58  [449s]
+done env_urban_pos_dropdither_sel in 451s
+env_shoreline_pos_never        n=192  ret -1927.55  yaw dev   1.3 deg  probe cost 0.014  drift 3.585 [2.645,4.677] m  path RMS 1.812  w err 0.461  probing 0.00  n_drop 4.24  [446s]
+done env_shoreline_pos_never in 447s
+env_shoreline_dropdither       n=192  ret  -808.48  yaw dev  42.1 deg  probe cost 0.632  drift 2.862 [2.073,4.128] m  path RMS 1.422  w err 0.413  probing 0.28  n_drop 4.19  [395s]
+done env_shoreline_dropdither in 396s
+env_shoreline_pos_dropdither   n=192  ret -1069.08  yaw dev  43.4 deg  probe cost 0.663  drift 2.250 [1.746,2.928] m  path RMS 1.110  w err 0.407  probing 0.30  n_drop 4.19  [453s]
+done env_shoreline_pos_dropdither in 454s
+env_shoreline_gatedT           n=192  ret  -754.65  yaw dev  40.1 deg  probe cost 0.584  drift 2.833 [2.019,4.036] m  path RMS 1.329  w err 0.426  probing 0.00  n_drop 4.13  [395s]
+done env_shoreline_gatedT in 396s
+env_shoreline_pos_gatedT       n=192  ret  -956.45  yaw dev  40.8 deg  probe cost 0.596  drift 2.196 [1.758,2.845] m  path RMS 1.060  w err 0.426  probing 0.00  n_drop 4.14  [549s]
+done env_shoreline_pos_gatedT in 550s
+env_shoreline_pos_dropdither_sel n=192  ret -1042.94  yaw dev  34.0 deg  probe cost 0.460  drift 2.285 [1.814,2.906] m  path RMS 1.153  w err 0.414  probing 0.30  n_drop 4.03  [560s]
+done env_shoreline_pos_dropdither_sel in 562s
+rob_sig0.3_pos_never           n=192  ret   -24.17  yaw dev   1.3 deg  probe cost 0.013  drift 0.536 [0.412,0.661] m  path RMS 0.367  w err 0.418  probing 0.00  n_drop 1.37  [625s]
+done rob_sig0.3_pos_never in 626s
+rob_sig0.3_pos_dropdither_sel  n=192  ret   -19.10  yaw dev  15.9 deg  probe cost 0.153  drift 0.492 [0.398,0.584] m  path RMS 0.287  w err 0.391  probing 0.09  n_drop 1.35  [938s]
+done rob_sig0.3_pos_dropdither_sel in 940s
+rob_sig0.8_pos_never           n=192  ret   -47.77  yaw dev   1.3 deg  probe cost 0.013  drift 0.587 [0.452,0.718] m  path RMS 0.432  w err 0.439  probing 0.00  n_drop 1.40  [1016s]
+done rob_sig0.8_pos_never in 1019s
+rob_sig0.3_pos_gatedT          n=192  ret   -18.11  yaw dev  17.5 deg  probe cost 0.183  drift 0.455 [0.375,0.532] m  path RMS 0.257  w err 0.393  probing 0.00  n_drop 1.35  [1029s]
+done rob_sig0.3_pos_gatedT in 1031s
+rob_sig0.8_pos_dropdither_sel  n=192  ret   -26.63  yaw dev  16.0 deg  probe cost 0.155  drift 0.536 [0.439,0.633] m  path RMS 0.345  w err 0.421  probing 0.10  n_drop 1.40  [1008s]
+done rob_sig0.8_pos_dropdither_sel in 1011s
+rob_sig0.8_pos_gatedT          n=192  ret   -32.97  yaw dev  17.8 deg  probe cost 0.191  drift 0.603 [0.483,0.726] m  path RMS 0.361  w err 0.422  probing 0.00  n_drop 1.35  [1013s]
+done rob_sig0.8_pos_gatedT in 1015s
+rob_klo_pos_never              n=192  ret   -44.30  yaw dev   1.3 deg  probe cost 0.013  drift 0.607 [0.471,0.745] m  path RMS 0.418  w err 0.605  probing 0.00  n_drop 1.37  [1010s]
+done rob_klo_pos_never in 1013s
+rob_klo_pos_dropdither_sel     n=192  ret   -20.71  yaw dev  16.0 deg  probe cost 0.156  drift 0.495 [0.399,0.595] m  path RMS 0.292  w err 0.572  probing 0.10  n_drop 1.37  [1018s]
+done rob_klo_pos_dropdither_sel in 1020s
+rob_klo_pos_gatedT             n=192  ret   -24.52  yaw dev  17.7 deg  probe cost 0.186  drift 0.518 [0.417,0.622] m  path RMS 0.297  w err 0.570  probing 0.00  n_drop 1.35  [1017s]
+done rob_klo_pos_gatedT in 1019s
+rob_khi_pos_never              n=192  ret   -34.40  yaw dev   1.3 deg  probe cost 0.013  drift 0.566 [0.447,0.690] m  path RMS 0.403  w err 0.342  probing 0.00  n_drop 1.36  [1018s]
+done rob_khi_pos_never in 1020s
+rob_khi_pos_dropdither_sel     n=192  ret   -21.57  yaw dev  15.9 deg  probe cost 0.153  drift 0.503 [0.418,0.593] m  path RMS 0.317  w err 0.324  probing 0.09  n_drop 1.38  [1011s]
+done rob_khi_pos_dropdither_sel in 1014s
+rob_khi_pos_gatedT             n=192  ret   -23.53  yaw dev  17.6 deg  probe cost 0.185  drift 0.527 [0.436,0.622] m  path RMS 0.307  w err 0.326  probing 0.00  n_drop 1.35  [1022s]
+done rob_khi_pos_gatedT in 1024s
+tworole_tuned                  n=192  ret   -40.44  yaw dev  18.9 deg  probe cost 0.200  drift 0.689 [0.540,0.836] m  path RMS 0.459  w err 0.397  probing 0.11  n_drop 1.29  [929s]
+done tworole_tuned in 931s
+pos_tworole_tuned              n=192  ret   -22.59  yaw dev  21.2 deg  probe cost 0.228  drift 0.491 [0.398,0.587] m  path RMS 0.275  w err 0.390  probing 0.15  n_drop 1.41  [1050s]
+done pos_tworole_tuned in 1053s
+env_lab_tworole                n=192  ret   -21.34  yaw dev  18.2 deg  probe cost 0.180  drift 0.461 [0.377,0.552] m  path RMS 0.302  w err 0.323  probing 0.11  n_drop 1.83  [940s]
+done env_lab_tworole in 942s
+env_warehouse_tworole          n=192  ret   -85.59  yaw dev  32.3 deg  probe cost 0.414  drift 1.348 [1.194,1.511] m  path RMS 0.783  w err 0.423  probing 0.20  n_drop 1.49  [48488s]
+done env_warehouse_tworole in 48490s
+env_lab_pos_tworole            n=192  ret   -15.35  yaw dev  20.1 deg  probe cost 0.205  drift 0.334 [0.280,0.390] m  path RMS 0.181  w err 0.314  probing 0.14  n_drop 1.88  [48645s]
+done env_lab_pos_tworole in 48647s
+env_forest_tworole             n=192  ret   -15.71  yaw dev  15.2 deg  probe cost 0.125  drift 0.372 [0.313,0.431] m  path RMS 0.262  w err 0.547  probing 0.08  n_drop 2.36  [48462s]
+done env_forest_tworole in 48465s
+env_warehouse_pos_tworole      n=192  ret   -93.85  yaw dev  38.2 deg  probe cost 0.565  drift 1.301 [1.172,1.453] m  path RMS 0.638  w err 0.426  probing 0.26  n_drop 2.02  [48510s]
+done env_warehouse_pos_tworole in 48513s
+env_urban_tworole              n=192  ret  -123.52  yaw dev  23.0 deg  probe cost 0.280  drift 1.345 [1.060,1.683] m  path RMS 0.761  w err 0.671  probing 0.14  n_drop 1.34  [48076s]
+done env_urban_tworole in 48078s
+env_forest_pos_tworole         n=192  ret   -12.43  yaw dev  17.1 deg  probe cost 0.143  drift 0.289 [0.244,0.341] m  path RMS 0.172  w err 0.543  probing 0.12  n_drop 2.47  [48189s]
+done env_forest_pos_tworole in 48191s
+env_shoreline_tworole          n=192  ret  -640.50  yaw dev  40.9 deg  probe cost 0.602  drift 2.702 [1.968,3.783] m  path RMS 1.232  w err 0.401  probing 0.33  n_drop 4.10  [450s]
+done env_shoreline_tworole in 450s
+env_urban_pos_tworole          n=192  ret   -44.82  yaw dev  25.3 deg  probe cost 0.315  drift 0.893 [0.742,1.064] m  path RMS 0.451  w err 0.659  probing 0.17  n_drop 1.55  [511s]
+done env_urban_pos_tworole in 511s
+env_shoreline_pos_tworole      n=192  ret  -958.96  yaw dev  43.9 deg  probe cost 0.680  drift 2.033 [1.588,2.687] m  path RMS 0.967  w err 0.393  probing 0.36  n_drop 4.11  [516s]
+done env_shoreline_pos_tworole in 517s
+rob_sig0.3_pos_tworole         n=192  ret   -19.54  yaw dev  20.5 deg  probe cost 0.217  drift 0.480 [0.386,0.574] m  path RMS 0.248  w err 0.379  probing 0.15  n_drop 1.38  [555s]
+done rob_sig0.3_pos_tworole in 557s
+rob_sig0.8_pos_tworole         n=192  ret   -28.01  yaw dev  21.5 deg  probe cost 0.238  drift 0.533 [0.432,0.646] m  path RMS 0.322  w err 0.411  probing 0.14  n_drop 1.42  [516s]
+done rob_sig0.8_pos_tworole in 517s
+agent_res_b075_s0              n=192  ret   -85.33  yaw dev  13.9 deg  probe cost 0.119  drift 0.989 [0.773,1.215] m  path RMS 0.637  w err 0.382  probing 0.49  n_drop 1.31  [438s]
+done agent_res_b075_s0 in 438s
+rob_klo_pos_tworole            n=192  ret   -23.92  yaw dev  22.1 deg  probe cost 0.241  drift 0.517 [0.414,0.624] m  path RMS 0.278  w err 0.538  probing 0.15  n_drop 1.37  [521s]
+done rob_klo_pos_tworole in 522s
+rob_khi_pos_tworole            n=192  ret   -24.07  yaw dev  20.9 deg  probe cost 0.229  drift 0.544 [0.435,0.655] m  path RMS 0.294  w err 0.322  probing 0.14  n_drop 1.37  [521s]
+done rob_khi_pos_tworole in 522s
+agent_res_b075_s1              n=192  ret   -82.00  yaw dev  13.6 deg  probe cost 0.143  drift 0.987 [0.780,1.214] m  path RMS 0.632  w err 0.375  probing 0.56  n_drop 1.60  [440s]
+done agent_res_b075_s1 in 440s
+agent_res_b075_s2              n=192  ret   -72.11  yaw dev  11.9 deg  probe cost 0.076  drift 0.974 [0.770,1.206] m  path RMS 0.606  w err 0.380  probing 0.53  n_drop 1.24  [423s]
+done agent_res_b075_s2 in 423s
+agent_res_b075_s3              n=192  ret   -71.32  yaw dev  11.8 deg  probe cost 0.085  drift 0.962 [0.762,1.169] m  path RMS 0.617  w err 0.377  probing 0.35  n_drop 1.35  [417s]
+done agent_res_b075_s3 in 417s
+agent_res_b075_s4              n=192  ret   -73.79  yaw dev  19.3 deg  probe cost 0.183  drift 0.843 [0.657,1.031] m  path RMS 0.573  w err 0.366  probing 0.43  n_drop 1.34  [414s]
+done agent_res_b075_s4 in 414s
+agent_v2_s0                    n=192  ret   -52.78  yaw dev  16.5 deg  probe cost 0.145  drift 0.811 [0.650,0.981] m  path RMS 0.542  w err 0.396  probing 0.29  n_drop 1.28  [429s]
+done agent_v2_s0 in 429s
+agent_v2_s1                    n=192  ret   -52.88  yaw dev  16.6 deg  probe cost 0.154  drift 0.766 [0.621,0.924] m  path RMS 0.516  w err 0.397  probing 0.38  n_drop 1.39  [430s]
+done agent_v2_s1 in 430s
+agent_v2_s2                    n=192  ret   -65.14  yaw dev  16.9 deg  probe cost 0.160  drift 0.818 [0.636,1.013] m  path RMS 0.555  w err 0.400  probing 0.19  n_drop 1.30  [427s]
+done agent_v2_s2 in 427s
+agent_v2_s3                    n=192  ret   -53.04  yaw dev  21.7 deg  probe cost 0.218  drift 0.781 [0.629,0.933] m  path RMS 0.529  w err 0.391  probing 0.70  n_drop 1.27  [399s]
+done agent_v2_s3 in 399s
+agent_v2_s4                    n=192  ret   -41.70  yaw dev  15.9 deg  probe cost 0.139  drift 0.738 [0.597,0.883] m  path RMS 0.487  w err 0.396  probing 0.15  n_drop 1.30  [303s]
+done agent_v2_s4 in 303s
+ALL DONE

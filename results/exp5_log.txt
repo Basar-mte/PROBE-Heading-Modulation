@@ -1,0 +1,15 @@
+(a) conv/steady/passive        mean NEES_w 0.97  inside [1.73,2.29] 0 %  above 0 %  below 100 %
+(a) conv/steady/dither15       mean NEES_w 1.55  inside [1.73,2.29] 3 %  above 0 %  below 97 %
+(a) conv/steady/dither30       mean NEES_w 1.72  inside [1.73,2.29] 44 %  above 0 %  below 56 %
+(a) conv/steady/dither60       mean NEES_w 1.90  inside [1.73,2.29] 84 %  above 1 %  below 15 %
+(a) conv/steady/dither90       mean NEES_w 1.86  inside [1.73,2.29] 82 %  above 0 %  below 18 %
+(a) conv/gusty/passive         mean NEES_w 1.29  inside [1.73,2.29] 0 %  above 0 %  below 100 %
+(a) conv/gusty/dither15        mean NEES_w 2.77  inside [1.73,2.29] 3 %  above 97 %  below 0 %
+(a) conv/gusty/dither30        mean NEES_w 3.19  inside [1.73,2.29] 0 %  above 100 %  below 0 %
+(a) conv/gusty/dither60        mean NEES_w 3.64  inside [1.73,2.29] 0 %  above 100 %  below 0 %
+(a) conv/gusty/dither90        mean NEES_w 3.54  inside [1.73,2.29] 0 %  above 100 %  below 0 %
+(b) gust_default/passive   NEES_w 1.31 inside 0 %   NEES_12 11.4 [11.1,13.0] inside 47 %  [46s]
+(b) gust_default/dither30  NEES_w 3.05 inside 1 %   NEES_12 14.6 [11.1,13.0] inside 4 %  [91s]
+(b) gust_matched/passive   NEES_w 1.16 inside 0 %   NEES_12 9.5 [11.1,13.0] inside 0 %  [137s]
+(b) gust_matched/dither30  NEES_w 2.11 inside 97 %   NEES_12 12.2 [11.1,13.0] inside 82 %  [180s]
+saved C:\Users\mabas\OneDrive - Padakhep Manabik Unnayan Kendra\Desktop\Research\Drone with RL\experiments\..\results\exp5_consistency.json

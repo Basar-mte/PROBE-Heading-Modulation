@@ -1,0 +1,2 @@
+agent_v2_s0                    n=192  ret   -52.78  yaw dev  16.5 deg  probe cost 0.145  drift 0.811 [0.650,0.981] m  path RMS 0.542  w err 0.396  probing 0.29  n_drop 1.28  [556s]
+agent_v2_s1                    n=192  ret   -52.88  yaw dev  16.6 deg  probe cost 0.154  drift 0.766 [0.621,0.924] m  path RMS 0.516  w err 0.397  probing 0.38  n_drop 1.39  [525s]

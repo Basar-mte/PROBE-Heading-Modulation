@@ -1,0 +1,24 @@
+done dropdither seed 778: 132 dropouts [409s]
+done never seed 777: 134 dropouts [409s]
+done never seed 778: 122 dropouts [410s]
+done dropdither seed 777: 133 dropouts [410s]
+
+dropdither: 257 dropouts
+  recovered share of squared drift: 1 - sum(set2)/sum(pre2) = 0.807
+  calibration sum(set2)/sum(dPpp) = 1.12;  sum(pre2)/sum(dPpp_pre) = 1.05
+C:\Users\mabas\OneDrive - Padakhep Manabik Unnayan Kendra\Desktop\Research\Drone with RL\experiments\exp12_recover_validation.py:98: RuntimeWarning: invalid value encountered in sqrt
+  f"  predicted RMS {np.sqrt(a['dPpp'][b].mean()):.3f}  recovered {1 - a['set2'][b].sum() / a['pre2'][b].sum():.2f}"
+  T  0.3-2    n= 72  pre RMS 0.172  settled RMS 0.078  predicted RMS nan  recovered 0.80  unrecoverable share dU/dPpp_pre -0.01
+  T  2.0-4    n= 73  pre RMS 0.352  settled RMS 0.167  predicted RMS 0.149  recovered 0.78  unrecoverable share dU/dPpp_pre 0.13
+  T  4.0-6    n= 59  pre RMS 0.639  settled RMS 0.346  predicted RMS 0.318  recovered 0.71  unrecoverable share dU/dPpp_pre 0.12
+  T  6.0-10   n= 41  pre RMS 1.694  settled RMS 0.700  predicted RMS 0.604  recovered 0.83  unrecoverable share dU/dPpp_pre 0.19
+  T 10.0-60   n= 12  pre RMS 2.987  settled RMS 1.307  predicted RMS 1.371  recovered 0.81  unrecoverable share dU/dPpp_pre 0.20
+
+never: 256 dropouts
+  recovered share of squared drift: 1 - sum(set2)/sum(pre2) = 0.340
+  calibration sum(set2)/sum(dPpp) = 3.38;  sum(pre2)/sum(dPpp_pre) = 1.07
+  T  0.3-2    n= 67  pre RMS 0.200  settled RMS 0.122  predicted RMS nan  recovered 0.63  unrecoverable share dU/dPpp_pre -0.31
+  T  2.0-4    n= 78  pre RMS 0.412  settled RMS 0.170  predicted RMS 0.131  recovered 0.83  unrecoverable share dU/dPpp_pre 0.10
+  T  4.0-6    n= 59  pre RMS 0.815  settled RMS 0.429  predicted RMS 0.360  recovered 0.72  unrecoverable share dU/dPpp_pre 0.13
+  T  6.0-10   n= 41  pre RMS 2.291  settled RMS 0.924  predicted RMS 0.809  recovered 0.84  unrecoverable share dU/dPpp_pre 0.21
+  T 10.0-60   n= 11  pre RMS 4.841  settled RMS 5.216  predicted RMS 2.493  recovered -0.16  unrecoverable share dU/dPpp_pre 0.27

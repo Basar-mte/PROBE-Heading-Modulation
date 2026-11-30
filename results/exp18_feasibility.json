@@ -1,0 +1,25 @@
+{
+ "original filter (14 states)": {
+  "mac_per_tick": 10509.0,
+  "mmac_per_s": 1.0509,
+  "floats_state": 616,
+  "share_of_budget_pct": 2.502142857142857
+ },
+ "position-state filter (16 states)": {
+  "mac_per_tick": 14126.0,
+  "mmac_per_s": 1.4126,
+  "floats_state": 800,
+  "share_of_budget_pct": 3.3633333333333337
+ },
+ "two-role rule (every 0.5 s)": {
+  "mac_per_decision": 112704.0,
+  "mmac_per_s": 0.225408,
+  "share_of_budget_pct": 0.5366857142857143
+ },
+ "spin / reciprocating turn (every tick)": {
+  "mac_per_tick": 20,
+  "mmac_per_s": 0.002,
+  "share_of_budget_pct": 0.004761904761904762
+ },
+ "budget_mmac_per_s_at_25pct": 42.0
+}

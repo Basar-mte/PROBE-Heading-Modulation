@@ -1,0 +1,15 @@
+V1_02_medium: streaming 668 MB (compressed) of 668 MB
+  52/668 MB  1.4 MB/s
+  105/668 MB  0.8 MB/s
+  157/668 MB  0.6 MB/s
+  210/668 MB  0.5 MB/s
+  262/668 MB  0.5 MB/s
+  315/668 MB  0.5 MB/s
+  367/668 MB  0.5 MB/s
+  419/668 MB  0.5 MB/s
+  472/668 MB  0.5 MB/s
+  524/668 MB  0.5 MB/s
+  577/668 MB  0.5 MB/s
+  629/668 MB  0.5 MB/s
+  V1_02_medium: mav0/imu0/data.csv -> imu0.csv (2.4 MB)
+  V1_02_medium: mav0/state_groundtruth_estimate0/data.csv -> groundtruth.csv (2.8 MB)

@@ -1,0 +1,17 @@
+{
+ "tag": "debug_res",
+ "mode": "residual",
+ "obs": "full",
+ "budget": null,
+ "lam": 0.0,
+ "lam_lr": 0.05,
+ "rule_lam": 30.0,
+ "epochs": 3,
+ "N": 16,
+ "seed": 0,
+ "updates": 4,
+ "hidden": 128,
+ "gamma": 0.98,
+ "c_t": 1.0,
+ "k_cal": 0.1
+}

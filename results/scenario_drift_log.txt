@@ -1,0 +1,16 @@
+dropout overlapping 90deg turn         inertial A=  0 r=1.2: drop 2.4s  drift med 0.281 mean 0.325 p90 0.614 m  path RMS 0.335  v err in drop 0.153
+dropout overlapping 90deg turn         ukf      A=  0 r=1.2: drop 2.4s  drift med 0.208 mean 0.224 p90 0.350 m  w err@19s 0.54  NEES_v(drop) 0.03 path RMS 0.214  v err in drop 0.104
+dropout overlapping 90deg turn         ukf      A= 45 r=1.2: drop 2.4s  drift med 0.191 mean 0.201 p90 0.317 m  w err@19s 0.26  NEES_v(drop) 0.05 path RMS 0.190  v err in drop 0.091
+dropout overlapping 90deg turn         ukf      A= 90 r=1.2: drop 2.4s  drift med 0.209 mean 0.226 p90 0.352 m  w err@19s 0.22  NEES_v(drop) 0.08 path RMS 0.197  v err in drop 0.100
+dropout overlapping 90deg turn         inertial A=  0 r=3.0: drop 6.2s  drift med 1.057 mean 1.740 p90 2.631 m  path RMS 1.553  v err in drop 0.337
+dropout overlapping 90deg turn         ukf      A=  0 r=3.0: drop 5.9s  drift med 0.838 mean 1.183 p90 1.868 m  w err@19s 0.53  NEES_v(drop) 0.17 path RMS 1.026  v err in drop 0.222
+dropout overlapping 90deg turn         ukf      A= 45 r=3.0: drop 5.7s  drift med 0.772 mean 0.775 p90 1.145 m  w err@19s 0.26  NEES_v(drop) 0.15 path RMS 0.585  v err in drop 0.155
+dropout overlapping 90deg turn         ukf      A= 90 r=3.0: drop 5.6s  drift med 0.570 mean 0.598 p90 0.921 m  w err@19s 0.20  NEES_v(drop) 0.11 path RMS 0.446  v err in drop 0.126
+dropout on straight, no turn           inertial A=  0 r=1.2: drop 2.2s  drift med 0.310 mean 0.353 p90 0.632 m  path RMS 0.385  v err in drop 0.167
+dropout on straight, no turn           ukf      A=  0 r=1.2: drop 2.2s  drift med 0.180 mean 0.219 p90 0.313 m  w err@19s 0.54  NEES_v(drop) 0.01 path RMS 0.282  v err in drop 0.101
+dropout on straight, no turn           ukf      A= 45 r=1.2: drop 2.2s  drift med 0.168 mean 0.196 p90 0.303 m  w err@19s 0.26  NEES_v(drop) 0.05 path RMS 0.258  v err in drop 0.094
+dropout on straight, no turn           inertial A=  0 r=3.0: drop 5.9s  drift med 1.296 mean 1.808 p90 3.049 m  path RMS 1.790  v err in drop 0.331
+dropout on straight, no turn           ukf      A=  0 r=3.0: drop 5.8s  drift med 0.804 mean 1.120 p90 1.940 m  w err@19s 0.55  NEES_v(drop) 0.04 path RMS 1.244  v err in drop 0.205
+dropout on straight, no turn           ukf      A= 45 r=3.0: drop 5.7s  drift med 0.723 mean 0.932 p90 1.414 m  w err@19s 0.26  NEES_v(drop) 0.17 path RMS 0.947  v err in drop 0.175
+wind step @8s, dropout straight @14s   ukf      A=  0 r=3.0: drop 5.6s  drift med 1.044 mean 1.401 p90 2.722 m  w err@19s 0.69  NEES_v(drop) 0.07 path RMS 1.336  v err in drop 0.258
+wind step @8s, dropout straight @14s   ukf      A= 45 r=3.0: drop 5.7s  drift med 1.061 mean 1.508 p90 2.511 m  w err@19s 0.43  NEES_v(drop) 0.56 path RMS 1.534  v err in drop 0.272

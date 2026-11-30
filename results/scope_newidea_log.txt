@@ -1,0 +1,11 @@
+9 tasks on 9 workers
+done base_never in 79s
+done base_dropdither in 80s
+done base_instsin in 80s
+done base_mn in 81s
+done pos_postprobe in 110s
+done pos_dropdither in 111s
+done pos_dropdither_post in 112s
+done pos_never in 113s
+done pos_mn in 118s
+ALL DONE

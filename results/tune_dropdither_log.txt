@@ -1,0 +1,6 @@
+A    60: loss 81.82 drift 0.882 heading 10.7
+A    75: loss 71.47 drift 0.831 heading 13.3
+A    90: loss 59.63 drift 0.709 heading 15.4
+A   105: loss 48.24 drift 0.658 heading 17.6
+A   120: loss 41.89 drift 0.633 heading 20.0
+best A 120.0 [1572s]

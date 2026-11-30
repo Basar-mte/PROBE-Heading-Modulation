@@ -1,0 +1,5 @@
+env_lab_analyticfull30         n=128  ret   -33.84  yaw dev   6.9 deg  probe cost 0.036  drift 0.779 [0.595,0.993] m  path RMS 0.465  w err 0.335  probing 0.06  n_drop 1.98  [148s]
+env_warehouse_analyticfull30   n=128  ret   -77.98  yaw dev   5.3 deg  probe cost 0.016  drift 1.648 [1.435,1.867] m  path RMS 0.903  w err 0.513  probing 0.06  n_drop 1.56  [138s]
+env_forest_analyticfull30      n=128  ret   -14.12  yaw dev   6.9 deg  probe cost 0.035  drift 0.472 [0.374,0.574] m  path RMS 0.312  w err 0.566  probing 0.06  n_drop 2.13  [158s]
+env_urban_analyticfull30       n=128  ret  -168.07  yaw dev   5.8 deg  probe cost 0.027  drift 1.792 [1.391,2.192] m  path RMS 1.067  w err 0.738  probing 0.06  n_drop 1.52  [139s]
+env_shoreline_analyticfull30   n=128  ret -2886.81  yaw dev  10.1 deg  probe cost 0.049  drift 5.213 [3.475,7.546] m  path RMS 2.668  w err 0.479  probing 0.05  n_drop 4.02  [124s]

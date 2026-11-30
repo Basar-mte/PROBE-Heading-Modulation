@@ -1,0 +1,1 @@
+{"name": "pos_dropdither_A75", "task": {"name": "pos_dropdither_A75", "est": "pos", "pol": "dropdither", "A": 75.0}, "loss": 22.522903010113, "drift": 0.5485540304824642, "drift_settled": 0.40368141414182634, "path": 0.31648975412983227, "heading": 13.464216093023326, "secs": 685.0386755466461}

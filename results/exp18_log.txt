@@ -1,0 +1,52 @@
+code e3e1350650e8: 25 tasks in group all
+c18_rob_sig0.3_dither          n=192  ret   -19.10  yaw dev  15.9 deg  probe cost 0.153  drift 0.492 [0.398,0.584] m  path RMS 0.287  w err 0.391  probing 0.09  n_drop 1.35  [300s]
+done c18_rob_sig0.3_dither in 300s
+c18_rob_sig0.8_dither          n=192  ret   -26.63  yaw dev  16.0 deg  probe cost 0.155  drift 0.536 [0.439,0.633] m  path RMS 0.345  w err 0.421  probing 0.10  n_drop 1.40  [298s]
+done c18_rob_sig0.8_dither in 299s
+c18_rob_sig0.3_never           n=192  ret   -24.17  yaw dev   1.3 deg  probe cost 0.013  drift 0.536 [0.412,0.661] m  path RMS 0.367  w err 0.418  probing 0.00  n_drop 1.37  [300s]
+done c18_rob_sig0.3_never in 300s
+c18_rob_sig0.8_never           n=192  ret   -47.77  yaw dev   1.3 deg  probe cost 0.013  drift 0.587 [0.452,0.718] m  path RMS 0.432  w err 0.439  probing 0.00  n_drop 1.40  [299s]
+done c18_rob_sig0.8_never in 299s
+c18_repro_recip                n=192  ret   -34.76  yaw dev  30.4 deg  probe cost 0.472  drift 0.431 [0.353,0.508] m  path RMS 0.243  w err 0.395  probing 0.00  n_drop 1.35  [303s]
+done c18_repro_recip in 303s
+c18_rob_sig0.3_recip_bal       n=192  ret   -29.14  yaw dev  27.5 deg  probe cost 0.394  drift 0.357 [0.291,0.425] m  path RMS 0.226  w err 0.385  probing 0.00  n_drop 1.31  [301s]
+done c18_rob_sig0.3_recip_bal in 301s
+c18_rob_sig0.3_recip           n=192  ret   -32.28  yaw dev  30.3 deg  probe cost 0.467  drift 0.376 [0.310,0.444] m  path RMS 0.212  w err 0.384  probing 0.00  n_drop 1.31  [301s]
+done c18_rob_sig0.3_recip in 301s
+c18_rob_sig0.3_spin            n=192  ret   -28.66  yaw dev  27.5 deg  probe cost 0.401  drift 0.334 [0.278,0.399] m  path RMS 0.206  w err 0.385  probing 0.00  n_drop 1.30  [301s]
+done c18_rob_sig0.3_spin in 301s
+c18_rob_sig0.8_spin            n=192  ret   -38.55  yaw dev  27.7 deg  probe cost 0.409  drift 0.521 [0.422,0.623] m  path RMS 0.295  w err 0.414  probing 0.00  n_drop 1.40  [303s]
+done c18_rob_sig0.8_spin in 303s
+c18_rob_klo_never              n=192  ret   -44.30  yaw dev   1.3 deg  probe cost 0.013  drift 0.607 [0.471,0.745] m  path RMS 0.418  w err 0.605  probing 0.00  n_drop 1.37  [201s]
+done c18_rob_klo_never in 201s
+c18_rob_klo_dither             n=192  ret   -20.71  yaw dev  16.0 deg  probe cost 0.156  drift 0.495 [0.399,0.595] m  path RMS 0.292  w err 0.572  probing 0.10  n_drop 1.37  [201s]
+done c18_rob_klo_dither in 201s
+c18_rob_sig0.8_recip           n=192  ret   -39.39  yaw dev  30.4 deg  probe cost 0.471  drift 0.523 [0.417,0.633] m  path RMS 0.295  w err 0.415  probing 0.00  n_drop 1.38  [202s]
+done c18_rob_sig0.8_recip in 202s
+c18_rob_sig0.8_recip_bal       n=192  ret   -36.97  yaw dev  27.7 deg  probe cost 0.400  drift 0.499 [0.402,0.607] m  path RMS 0.308  w err 0.415  probing 0.00  n_drop 1.38  [203s]
+done c18_rob_sig0.8_recip_bal in 203s
+c18_rob_klo_spin               n=192  ret   -31.05  yaw dev  27.4 deg  probe cost 0.398  drift 0.392 [0.319,0.469] m  path RMS 0.234  w err 0.558  probing 0.00  n_drop 1.33  [203s]
+done c18_rob_klo_spin in 203s
+c18_rob_khi_never              n=192  ret   -34.40  yaw dev   1.3 deg  probe cost 0.013  drift 0.566 [0.447,0.690] m  path RMS 0.403  w err 0.342  probing 0.00  n_drop 1.36  [202s]
+done c18_rob_khi_never in 202s
+c18_rob_khi_dither             n=192  ret   -21.57  yaw dev  15.9 deg  probe cost 0.153  drift 0.503 [0.418,0.593] m  path RMS 0.317  w err 0.324  probing 0.09  n_drop 1.38  [202s]
+done c18_rob_khi_dither in 202s
+c18_rob_klo_recip              n=192  ret   -34.05  yaw dev  30.4 deg  probe cost 0.473  drift 0.406 [0.329,0.482] m  path RMS 0.232  w err 0.557  probing 0.00  n_drop 1.38  [203s]
+done c18_rob_klo_recip in 204s
+c18_rob_klo_recip_bal          n=192  ret   -30.26  yaw dev  27.5 deg  probe cost 0.395  drift 0.395 [0.314,0.477] m  path RMS 0.241  w err 0.559  probing 0.00  n_drop 1.38  [204s]
+done c18_rob_klo_recip_bal in 204s
+c18_bal_shore                  n=192  ret  -700.33  yaw dev  57.0 deg  probe cost 1.151  drift 2.088 [1.540,3.003] m  path RMS 0.921  w err 0.387  probing 0.00  n_drop 4.12  [173s]
+done c18_bal_shore in 173s
+c18_rob_khi_spin               n=192  ret   -31.67  yaw dev  27.4 deg  probe cost 0.397  drift 0.415 [0.344,0.492] m  path RMS 0.248  w err 0.319  probing 0.00  n_drop 1.31  [176s]
+c18_rob_khi_recip              n=192  ret   -35.14  yaw dev  30.4 deg  probe cost 0.472  drift 0.436 [0.357,0.519] m  path RMS 0.253  w err 0.319  probing 0.00  n_drop 1.34  [176s]
+done c18_rob_khi_spin in 176s
+done c18_rob_khi_recip in 176s
+c18_rob_khi_recip_bal          n=192  ret   -32.16  yaw dev  27.6 deg  probe cost 0.398  drift 0.432 [0.354,0.515] m  path RMS 0.264  w err 0.319  probing 0.00  n_drop 1.33  [176s]
+done c18_rob_khi_recip_bal in 176s
+c18_bal_main                   n=192  ret   -30.84  yaw dev  27.5 deg  probe cost 0.395  drift 0.404 [0.330,0.480] m  path RMS 0.253  w err 0.396  probing 0.00  n_drop 1.34  [176s]
+done c18_bal_main in 176s
+c18_bal_fresh                  n=192  ret   -28.54  yaw dev  25.9 deg  probe cost 0.350  drift 0.391 [0.323,0.460] m  path RMS 0.237  w err 0.410  probing 0.00  n_drop 1.25  [175s]
+done c18_bal_fresh in 175s
+c18_bal_confirm                n=192  ret   -29.79  yaw dev  26.6 deg  probe cost 0.378  drift 0.415 [0.342,0.493] m  path RMS 0.244  w err 0.400  probing 0.00  n_drop 1.29  [176s]
+done c18_bal_confirm in 176s
+ALL DONE

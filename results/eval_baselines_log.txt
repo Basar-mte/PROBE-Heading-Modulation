@@ -1,0 +1,27 @@
+never                          n=192  ret   -85.18  yaw dev   1.3 deg  probe cost 0.013  drift 1.048 [0.828,1.273] m  path RMS 0.672  w err 0.428  probing 0.00  n_drop 1.22  [107s]
+always_A20                     n=192  ret   -86.12  yaw dev  14.7 deg  probe cost 0.100  drift 0.997 [0.787,1.224] m  path RMS 0.651  w err 0.365  probing 1.00  n_drop 1.24  [82s]
+always_A45                     n=192  ret   -89.26  yaw dev  33.0 deg  probe cost 0.453  drift 0.927 [0.733,1.128] m  path RMS 0.590  w err 0.337  probing 1.00  n_drop 1.96  [86s]
+always_A90                     n=192  ret  -123.71  yaw dev  64.8 deg  probe cost 1.561  drift 0.722 [0.590,0.862] m  path RMS 0.471  w err 0.324  probing 1.00  n_drop 3.11  [83s]
+threshold_0.2                  n=192  ret   -84.78  yaw dev  29.2 deg  probe cost 0.370  drift 0.932 [0.743,1.136] m  path RMS 0.593  w err 0.339  probing 0.81  n_drop 1.82  [98s]
+threshold_0.35                 n=192  ret   -74.70  yaw dev  12.6 deg  probe cost 0.093  drift 1.014 [0.792,1.240] m  path RMS 0.629  w err 0.353  probing 0.18  n_drop 1.32  [100s]
+threshold_0.5                  n=192  ret   -71.22  yaw dev   7.6 deg  probe cost 0.040  drift 1.015 [0.802,1.241] m  path RMS 0.628  w err 0.366  probing 0.06  n_drop 1.27  [110s]
+threshold_0.8                  n=192  ret   -76.76  yaw dev   4.7 deg  probe cost 0.023  drift 1.007 [0.796,1.234] m  path RMS 0.648  w err 0.382  probing 0.02  n_drop 1.27  [155s]
+analytic_lam3                  n=192  ret   -69.41  yaw dev   7.2 deg  probe cost 0.039  drift 0.997 [0.790,1.216] m  path RMS 0.621  w err 0.380  probing 0.14  n_drop 1.27  [148s]
+analytic_lam10                 n=192  ret   -65.46  yaw dev  12.9 deg  probe cost 0.094  drift 0.925 [0.730,1.135] m  path RMS 0.600  w err 0.363  probing 0.25  n_drop 1.28  [142s]
+analytic_lam30                 n=192  ret   -63.42  yaw dev  18.5 deg  probe cost 0.172  drift 0.865 [0.692,1.060] m  path RMS 0.562  w err 0.351  probing 0.35  n_drop 1.46  [154s]
+analytic_lam100                n=192  ret   -65.90  yaw dev  24.2 deg  probe cost 0.271  drift 0.845 [0.675,1.031] m  path RMS 0.542  w err 0.340  probing 0.73  n_drop 1.49  [131s]
+analytic_lam300                n=192  ret   -88.18  yaw dev  35.4 deg  probe cost 0.543  drift 0.848 [0.682,1.024] m  path RMS 0.563  w err 0.332  probing 1.00  n_drop 2.08  [151s]
+Traceback (most recent call last):
+  File "C:\Users\mabas\OneDrive - Padakhep Manabik Unnayan Kendra\Desktop\Research\Drone with RL\experiments\eval_policies.py", line 74, in <module>
+    evaluate("inertial_never", Never(), env_kwargs=dict(estimator="inertial"))
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mabas\OneDrive - Padakhep Manabik Unnayan Kendra\Desktop\Research\Drone with RL\experiments\eval_policies.py", line 45, in evaluate
+    ret, cost, em = run_episode(env, pol)
+                    ~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\mabas\OneDrive - Padakhep Manabik Unnayan Kendra\Desktop\Research\Drone with RL\experiments\..\probe\rl\sac.py", line 144, in run_episode
+    obs2, r, c, done, info = env.step(a)
+                             ~~~~~~~~^^^
+  File "C:\Users\mabas\OneDrive - Padakhep Manabik Unnayan Kendra\Desktop\Research\Drone with RL\experiments\..\probe\env.py", line 159, in step
+    w_err += out["w_err"]
+             ~~~^^^^^^^^^
+KeyError: 'w_err'

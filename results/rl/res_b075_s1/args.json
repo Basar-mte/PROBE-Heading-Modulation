@@ -1,0 +1,17 @@
+{
+ "tag": "res_b075_s1",
+ "mode": "residual",
+ "obs": "full",
+ "budget": 0.75,
+ "lam": 5.0,
+ "lam_lr": 1.0,
+ "rule_lam": 30.0,
+ "epochs": 50,
+ "N": 48,
+ "seed": 1,
+ "updates": 8,
+ "hidden": 128,
+ "gamma": 0.98,
+ "c_t": 1.0,
+ "k_cal": 0.1
+}

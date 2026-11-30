@@ -1,0 +1,3 @@
+mj_never                       n=96  ret  -112.78  yaw dev   1.3 deg  probe cost 0.013  drift 1.013 [0.665,1.415] m  path RMS 0.678  w err 0.438  probing 0.00  n_drop 1.20  [162s]
+mj_always_A45                  n=96  ret  -114.55  yaw dev  33.0 deg  probe cost 0.453  drift 0.918 [0.601,1.296] m  path RMS 0.591  w err 0.349  probing 1.00  n_drop 1.98  [146s]
+mj_analytic_lam30              n=96  ret  -109.38  yaw dev  18.5 deg  probe cost 0.170  drift 0.915 [0.585,1.306] m  path RMS 0.594  w err 0.368  probing 0.34  n_drop 1.32  [176s]

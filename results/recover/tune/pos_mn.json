@@ -1,0 +1,1 @@
+{"name": "pos_mn", "task": {"name": "pos_mn", "est": "pos", "pol": "never", "probe": {"mode": "mn"}}, "loss": 27.449551350775934, "drift": 0.47959994214732005, "drift_settled": 0.37289442119646193, "path": 0.2908884265907888, "heading": 20.253910274374284, "secs": 697.5060334205627}

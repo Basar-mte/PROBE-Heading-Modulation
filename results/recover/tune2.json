@@ -1,0 +1,302 @@
+{
+ "best": {
+  "pos_dropdither_A": {
+   "name": "pos_dropdither_A90",
+   "est": "pos",
+   "pol": "dropdither",
+   "A": 90.0
+  },
+  "pos_rgs_th": {
+   "name": "pos_rgs_th0.01",
+   "est": "pos",
+   "pol": "never",
+   "probe": {
+    "mode": "rgs",
+    "theta": 0.01
+   }
+  },
+  "pos_tgs_T": {
+   "name": "pos_tgs_T1",
+   "est": "pos",
+   "pol": "never",
+   "probe": {
+    "mode": "tgs",
+    "T_on": 1.0
+   }
+  }
+ },
+ "rows": [
+  {
+   "name": "pos_dropdither_A120",
+   "task": {
+    "name": "pos_dropdither_A120",
+    "est": "pos",
+    "pol": "dropdither",
+    "A": 120.0
+   },
+   "loss": 27.499402326791852,
+   "drift": 0.49913428452508696,
+   "drift_settled": 0.38647108302624816,
+   "path": 0.2871165985349348,
+   "heading": 20.34465881958063,
+   "secs": 836.2955870628357
+  },
+  {
+   "name": "pos_dropdither_A45",
+   "task": {
+    "name": "pos_dropdither_A45",
+    "est": "pos",
+    "pol": "dropdither",
+    "A": 45.0
+   },
+   "loss": 30.723948627893776,
+   "drift": 0.5517602352854855,
+   "drift_settled": 0.48603751217214924,
+   "path": 0.3625109316517854,
+   "heading": 8.439262276349316,
+   "secs": 837.6996378898621
+  },
+  {
+   "name": "pos_dropdither_A60",
+   "task": {
+    "name": "pos_dropdither_A60",
+    "est": "pos",
+    "pol": "dropdither",
+    "A": 60.0
+   },
+   "loss": 27.08505497833437,
+   "drift": 0.5573995078264621,
+   "drift_settled": 0.4458859894135474,
+   "path": 0.34467065729719076,
+   "heading": 10.997797693558487,
+   "secs": 836.742128610611
+  },
+  {
+   "name": "pos_dropdither_A90",
+   "task": {
+    "name": "pos_dropdither_A90",
+    "est": "pos",
+    "pol": "dropdither",
+    "A": 90.0
+   },
+   "loss": 20.163154070678846,
+   "drift": 0.4694328482858223,
+   "drift_settled": 0.3677939118250692,
+   "path": 0.28651984184474294,
+   "heading": 15.885016912298411,
+   "secs": 836.2612478733063
+  },
+  {
+   "name": "pos_never",
+   "task": {
+    "name": "pos_never",
+    "est": "pos",
+    "pol": "never"
+   },
+   "loss": 29.56387546441484,
+   "drift": 0.5792446654786589,
+   "drift_settled": 0.4773697067624086,
+   "path": 0.3654651936668108,
+   "heading": 1.317789198982287,
+   "secs": 836.222309589386
+  },
+  {
+   "name": "pos_rgs_th0.001",
+   "task": {
+    "name": "pos_rgs_th0.001",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "rgs",
+     "theta": 0.001
+    }
+   },
+   "loss": 19.418613870632736,
+   "drift": 0.5188020055995919,
+   "drift_settled": 0.4091628188360863,
+   "path": 0.291125638364456,
+   "heading": 17.00168305282995,
+   "secs": 840.4399287700653
+  },
+  {
+   "name": "pos_rgs_th0.003",
+   "task": {
+    "name": "pos_rgs_th0.003",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "rgs",
+     "theta": 0.003
+    }
+   },
+   "loss": 19.269739334575306,
+   "drift": 0.5286126840667922,
+   "drift_settled": 0.40436822476666157,
+   "path": 0.2990236884978095,
+   "heading": 14.967747731923355,
+   "secs": 849.0454614162445
+  },
+  {
+   "name": "pos_rgs_th0.01",
+   "task": {
+    "name": "pos_rgs_th0.01",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "rgs",
+     "theta": 0.01
+    }
+   },
+   "loss": 17.92848800804097,
+   "drift": 0.5243533915262903,
+   "drift_settled": 0.38343098345195187,
+   "path": 0.299759619660438,
+   "heading": 12.443677066071738,
+   "secs": 827.0281386375427
+  },
+  {
+   "name": "pos_rgs_th0.03",
+   "task": {
+    "name": "pos_rgs_th0.03",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "rgs",
+     "theta": 0.03
+    }
+   },
+   "loss": 28.189582764810293,
+   "drift": 0.5893627916173507,
+   "drift_settled": 0.42426738430478556,
+   "path": 0.3460987594056329,
+   "heading": 9.699343504230809,
+   "secs": 792.2762839794159
+  },
+  {
+   "name": "pos_rgs_th0.1",
+   "task": {
+    "name": "pos_rgs_th0.1",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "rgs",
+     "theta": 0.1
+    }
+   },
+   "loss": 24.789658931047082,
+   "drift": 0.5411010477812569,
+   "drift_settled": 0.4324870684024816,
+   "path": 0.3467938769692303,
+   "heading": 6.821973343001516,
+   "secs": 785.5579516887665
+  },
+  {
+   "name": "pos_rgs_th0.3",
+   "task": {
+    "name": "pos_rgs_th0.3",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "rgs",
+     "theta": 0.3
+    }
+   },
+   "loss": 31.587724264649264,
+   "drift": 0.5413490498590539,
+   "drift_settled": 0.4487732700648303,
+   "path": 0.3547810944873513,
+   "heading": 4.295014382866371,
+   "secs": 785.7012236118317
+  },
+  {
+   "name": "pos_tgs_T1",
+   "task": {
+    "name": "pos_tgs_T1",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "tgs",
+     "T_on": 1.0
+    }
+   },
+   "loss": 19.985929735210927,
+   "drift": 0.5016167628698063,
+   "drift_settled": 0.34866839976874225,
+   "path": 0.28833690199900947,
+   "heading": 17.97791551949189,
+   "secs": 785.30788397789
+  },
+  {
+   "name": "pos_tgs_T2",
+   "task": {
+    "name": "pos_tgs_T2",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "tgs",
+     "T_on": 2.0
+    }
+   },
+   "loss": 26.44820439433334,
+   "drift": 0.5183042183837309,
+   "drift_settled": 0.39839230839388895,
+   "path": 0.32359178117826737,
+   "heading": 14.359769887797379,
+   "secs": 768.3486745357513
+  },
+  {
+   "name": "pos_tgs_T3",
+   "task": {
+    "name": "pos_tgs_T3",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "tgs",
+     "T_on": 3.0
+    }
+   },
+   "loss": 31.231828641620748,
+   "drift": 0.5842139842562002,
+   "drift_settled": 0.42739307786859904,
+   "path": 0.34501420921021103,
+   "heading": 11.226387238883381,
+   "secs": 766.3198001384735
+  },
+  {
+   "name": "pos_tgs_T4",
+   "task": {
+    "name": "pos_tgs_T4",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "tgs",
+     "T_on": 4.0
+    }
+   },
+   "loss": 30.466312238746653,
+   "drift": 0.5466930638775953,
+   "drift_settled": 0.4213411361626762,
+   "path": 0.3526533240454781,
+   "heading": 8.272531015428765,
+   "secs": 784.7909862995148
+  },
+  {
+   "name": "pos_tgs_T6",
+   "task": {
+    "name": "pos_tgs_T6",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "tgs",
+     "T_on": 6.0
+    }
+   },
+   "loss": 23.566773510229563,
+   "drift": 0.5122404480488582,
+   "drift_settled": 0.4157031484990436,
+   "path": 0.35021246069085105,
+   "heading": 4.614979190488568,
+   "secs": 780.3545842170715
+  }
+ ]
+}

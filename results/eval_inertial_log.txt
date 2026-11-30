@@ -1,0 +1,1 @@
+inertial_never                 n=192  ret  -106.58  yaw dev   1.3 deg  probe cost 0.013  drift 1.284 [1.059,1.540] m  path RMS 0.849  w err 0.000  probing 0.00  n_drop 1.23  [50s]

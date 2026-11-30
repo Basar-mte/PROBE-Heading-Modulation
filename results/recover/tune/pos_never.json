@@ -1,0 +1,1 @@
+{"name": "pos_never", "task": {"name": "pos_never", "est": "pos", "pol": "never"}, "loss": 22.970645520104956, "drift": 0.5256157533283673, "drift_settled": 0.4425847495186832, "path": 0.36800868680052856, "heading": 1.1861925533956788, "secs": 676.2374527454376}

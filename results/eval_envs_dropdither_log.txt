@@ -1,0 +1,5 @@
+env_lab_dropdither             n=128  ret   -25.33  yaw dev  21.2 deg  probe cost 0.221  drift 0.480 [0.385,0.584] m  path RMS 0.321  w err 0.325  probing 0.09  n_drop 2.06  [1229s]
+env_warehouse_dropdither       n=128  ret   -71.12  yaw dev  35.1 deg  probe cost 0.479  drift 1.218 [1.093,1.343] m  path RMS 0.696  w err 0.412  probing 0.20  n_drop 1.50  [798s]
+env_forest_dropdither          n=128  ret   -16.03  yaw dev  16.5 deg  probe cost 0.146  drift 0.387 [0.315,0.468] m  path RMS 0.265  w err 0.561  probing 0.06  n_drop 2.31  [663s]
+env_urban_dropdither           n=128  ret  -115.83  yaw dev  24.8 deg  probe cost 0.314  drift 1.332 [1.052,1.655] m  path RMS 0.793  w err 0.702  probing 0.13  n_drop 1.53  [617s]
+env_shoreline_dropdither       n=128  ret  -172.54  yaw dev  42.1 deg  probe cost 0.625  drift 2.206 [1.949,2.486] m  path RMS 1.135  w err 0.437  probing 0.28  n_drop 4.16  [576s]

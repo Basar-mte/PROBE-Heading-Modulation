@@ -1,0 +1,4 @@
+{"epoch": 0, "ret": -18.9926, "cost": 0.3422, "lam": 0.0, "alpha": 0.1, "yaw_dev": 18.3634, "path_rms": 0.3082, "drift": 0.3422, "frac_probing": 0.5411, "dv_rms": 0.0298, "w_err": 0.3326, "wall": 17.9397, "eval_ret": -45.3388, "eval_cost": 0.8264, "eval_yaw_dev": 18.5225, "eval_path_rms": 0.4887, "eval_drift": 0.8727}
+{"epoch": 1, "ret": -17.9384, "cost": 0.4291, "lam": 0.0, "alpha": 0.0867, "yaw_dev": 16.732, "path_rms": 0.3245, "drift": 0.4429, "frac_probing": 0.4677, "dv_rms": 0.0575, "w_err": 0.3966, "wall": 64.1169, "q_loss": 0.0331, "pi_loss": -0.2206}
+{"epoch": 2, "ret": -36.7011, "cost": 0.658, "lam": 0.0, "alpha": 0.0752, "yaw_dev": 15.1983, "path_rms": 0.4797, "drift": 0.658, "frac_probing": 0.4802, "dv_rms": 0.0574, "w_err": 0.362, "wall": 88.688, "q_loss": 0.2777, "pi_loss": -0.1509, "eval_ret": -27.2794, "eval_cost": 0.6187, "eval_yaw_dev": 10.2673, "eval_path_rms": 0.4574, "eval_drift": 0.6677}
+done in 117.33333730697632 s

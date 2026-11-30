@@ -1,0 +1,5 @@
+env_lab_refaware               n=128  ret   -26.66  yaw dev  22.9 deg  probe cost 0.236  drift 0.485 [0.391,0.586] m  path RMS 0.320  w err 0.313  probing 0.15  n_drop 2.04  [423s]
+env_warehouse_refaware         n=128  ret   -90.58  yaw dev  35.8 deg  probe cost 0.477  drift 1.398 [1.237,1.581] m  path RMS 0.777  w err 0.407  probing 0.23  n_drop 1.50  [405s]
+env_forest_refaware            n=128  ret   -15.74  yaw dev  18.5 deg  probe cost 0.161  drift 0.360 [0.298,0.425] m  path RMS 0.251  w err 0.551  probing 0.12  n_drop 2.22  [392s]
+env_urban_refaware             n=128  ret  -123.01  yaw dev  25.7 deg  probe cost 0.305  drift 1.412 [1.097,1.762] m  path RMS 0.828  w err 0.696  probing 0.16  n_drop 1.53  [349s]
+env_shoreline_refaware         n=128  ret  -394.57  yaw dev  45.4 deg  probe cost 0.705  drift 2.577 [1.994,3.502] m  path RMS 1.229  w err 0.426  probing 0.35  n_drop 4.12  [290s]

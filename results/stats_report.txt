@@ -1,0 +1,77 @@
+code versions in the compared files: ['b57535e0bc67']
+A            always 45 deg                          diff -0.121 [-0.209,-0.042] (-11.5 %) p 0.0036 holm 0.0255  MDE 0.120
+A            always 90 deg (0.4 Hz)                 diff -0.325 [-0.468,-0.195] (-31.0 %) p 0.0000 holm 0.0008  MDE 0.197
+A            covariance threshold 0.2               diff -0.116 [-0.203,-0.039] (-11.1 %) p 0.0047 holm 0.0282  MDE 0.118
+A            diagonal rule mu=30                    diff -0.182 [-0.277,-0.100] (-17.4 %) p 0.0000 holm 0.0008  MDE 0.129
+A            diagonal rule mu=100                   diff -0.202 [-0.306,-0.108] (-19.3 %) p 0.0000 holm 0.0008  MDE 0.143
+A            diagonal rule mu=30, no probing in dropouts diff -0.030 [-0.103,+0.036] (-2.9 %) p 0.3987 holm 0.7974  MDE 0.099
+A            full-covariance rule mu=30             diff -0.002 [-0.039,+0.029] (-0.2 %) p 0.9120 holm 0.9120  MDE 0.048
+A            full-covariance rule mu=100            diff -0.030 [-0.080,+0.009] (-2.9 %) p 0.1989 holm 0.6134  MDE 0.064
+A            reference-aware rule (tuned)           diff -0.397 [-0.561,-0.251] (-37.9 %) p 0.0000 holm 0.0008  MDE 0.219
+A            reference-aware rule mu=30             diff -0.368 [-0.519,-0.233] (-35.1 %) p 0.0000 holm 0.0008  MDE 0.204
+A            dither only in dropouts (amplitude selected on training) diff -0.400 [-0.555,-0.264] (-38.2 %) p 0.0000 holm 0.0008  MDE 0.209
+A            two-role rule (tuned)                  diff -0.359 [-0.511,-0.229] (-34.2 %) p 0.0000 holm 0.0008  MDE 0.202
+A            learned residual (5 seeds)             diff -0.097 [-0.187,-0.023] (-9.3 %) p 0.0010 holm 0.0080  seed sd 0.062
+A            learned from scratch (5 seeds)         diff -0.069 [-0.133,-0.014] (-6.6 %) p 0.0054 holm 0.0282  seed sd 0.022
+A            improved learned residual (5 seeds)    diff -0.265 [-0.385,-0.160] (-25.3 %) p 0.0000 holm 0.0008  seed sd 0.033
+A            inertial only (no drag model)          diff +0.236 [-0.094,+0.554] (+22.5 %) p 0.1533 holm 0.6134  MDE 0.465
+B            residual vs diagonal rule mu=30        diff +0.085 [+0.005,+0.163] (+9.9 %) p 0.0014 holm 0.0070  seed sd 0.062
+B            residual vs full-covariance rule mu=30 diff -0.095 [-0.183,-0.025] (-9.1 %) p 0.0004 holm 0.0028  seed sd 0.062
+B            improved residual vs its base rule (tuned) diff +0.132 [+0.030,+0.241] (+20.3 %) p 0.0080 holm 0.0320  seed sd 0.033
+B            improved residual vs diagonal rule mu=30 diff -0.083 [-0.168,-0.006] (-9.6 %) p 0.0154 holm 0.0463  seed sd 0.033
+B            improved residual vs dither only in dropouts diff +0.135 [+0.051,+0.227] (+20.8 %) p 0.0005 holm 0.0033  seed sd 0.033
+B            improved residual vs two-role rule     diff +0.094 [+0.008,+0.188] (+13.6 %) p 0.0215 holm 0.0463  seed sd 0.033
+B            improved residual vs first residual    diff -0.168 [-0.277,-0.069] (-17.7 %) p 0.0001 holm 0.0008  seed sd 0.000
+B            residual vs from scratch               diff -0.028 [-0.105,+0.036] (-2.8 %) p 0.1340 holm 0.1340  seed sd 0.000
+C lab        always 45 deg                          diff -0.118 [-0.206,-0.048] (-15.2 %) p 0.0011 holm 0.0242  MDE 0.112
+C lab        diagonal rule mu=30                    diff -0.172 [-0.271,-0.092] (-22.2 %) p 0.0000 holm 0.0020  MDE 0.126
+C lab        full-covariance rule mu=30             diff +0.003 [-0.019,+0.025] (+0.4 %) p 0.8145 holm 1.0000  MDE 0.031
+C lab        reference-aware rule (tuned)           diff -0.291 [-0.445,-0.167] (-37.5 %) p 0.0000 holm 0.0020  MDE 0.198
+C lab        dither only in dropouts                diff -0.296 [-0.450,-0.171] (-38.1 %) p 0.0000 holm 0.0020  MDE 0.197
+C lab        two-role rule (tuned)                  diff -0.275 [-0.415,-0.158] (-35.4 %) p 0.0000 holm 0.0020  MDE 0.182
+C lab        learned residual, first (seed 0)       diff -0.087 [-0.169,-0.025] (-11.3 %) p 0.0069 holm 0.1242  MDE 0.102
+C lab        learned residual, improved (seed 0)    diff -0.245 [-0.384,-0.132] (-31.5 %) p 0.0000 holm 0.0020  MDE 0.178
+C warehouse  always 45 deg                          diff -0.009 [-0.165,+0.171] (-0.6 %) p 0.9216 holm 1.0000  MDE 0.239
+C warehouse  diagonal rule mu=30                    diff -0.041 [-0.188,+0.105] (-2.6 %) p 0.5867 holm 1.0000  MDE 0.211
+C warehouse  full-covariance rule mu=30             diff +0.043 [-0.039,+0.164] (+2.7 %) p 0.5750 holm 1.0000  MDE 0.148
+C warehouse  reference-aware rule (tuned)           diff -0.207 [-0.398,-0.018] (-12.9 %) p 0.0376 holm 0.5640  MDE 0.275
+C warehouse  dither only in dropouts                diff -0.386 [-0.558,-0.219] (-24.1 %) p 0.0000 holm 0.0020  MDE 0.242
+C warehouse  two-role rule (tuned)                  diff -0.364 [-0.547,-0.179] (-22.7 %) p 0.0001 holm 0.0042  MDE 0.266
+C warehouse  learned residual, first (seed 0)       diff -0.064 [-0.208,+0.081] (-4.0 %) p 0.3935 holm 1.0000  MDE 0.208
+C warehouse  learned residual, improved (seed 0)    diff -0.108 [-0.240,+0.025] (-6.7 %) p 0.1160 holm 1.0000  MDE 0.191
+C forest     always 45 deg                          diff -0.060 [-0.103,-0.021] (-12.8 %) p 0.0027 holm 0.0550  MDE 0.058
+C forest     diagonal rule mu=30                    diff -0.080 [-0.127,-0.037] (-17.1 %) p 0.0002 holm 0.0054  MDE 0.065
+C forest     full-covariance rule mu=30             diff +0.005 [-0.015,+0.024] (+1.0 %) p 0.6474 holm 1.0000  MDE 0.028
+C forest     reference-aware rule (tuned)           diff -0.108 [-0.174,-0.050] (-23.1 %) p 0.0005 holm 0.0126  MDE 0.090
+C forest     dither only in dropouts                diff -0.081 [-0.147,-0.023] (-17.3 %) p 0.0075 holm 0.1283  MDE 0.089
+C forest     two-role rule (tuned)                  diff -0.106 [-0.169,-0.049] (-22.6 %) p 0.0002 holm 0.0065  MDE 0.087
+C forest     learned residual, first (seed 0)       diff -0.039 [-0.073,-0.007] (-8.4 %) p 0.0184 holm 0.2952  MDE 0.047
+C forest     learned residual, improved (seed 0)    diff -0.074 [-0.131,-0.023] (-15.8 %) p 0.0034 holm 0.0655  MDE 0.076
+C urban      always 45 deg                          diff -0.061 [-0.178,+0.075] (-3.5 %) p 0.3862 holm 1.0000  MDE 0.184
+C urban      diagonal rule mu=30                    diff -0.202 [-0.343,-0.075] (-11.5 %) p 0.0020 holm 0.0430  MDE 0.190
+C urban      full-covariance rule mu=30             diff +0.035 [-0.021,+0.109] (+2.0 %) p 0.3723 holm 1.0000  MDE 0.096
+C urban      reference-aware rule (tuned)           diff -0.345 [-0.516,-0.188] (-19.6 %) p 0.0000 holm 0.0020  MDE 0.237
+C urban      dither only in dropouts                diff -0.425 [-0.673,-0.191] (-24.2 %) p 0.0005 holm 0.0120  MDE 0.348
+C urban      two-role rule (tuned)                  diff -0.430 [-0.616,-0.259] (-24.5 %) p 0.0000 holm 0.0020  MDE 0.257
+C urban      learned residual, first (seed 0)       diff -0.054 [-0.163,+0.047] (-3.1 %) p 0.3247 holm 1.0000  MDE 0.150
+C urban      learned residual, improved (seed 0)    diff -0.328 [-0.526,-0.153] (-18.6 %) p 0.0002 holm 0.0065  MDE 0.268
+C shoreline  always 45 deg                          diff -0.969 [-3.024,+1.038] (-16.5 %) p 0.3475 holm 1.0000  MDE 2.929
+C shoreline  diagonal rule mu=30                    diff -1.560 [-3.915,+0.675] (-26.5 %) p 0.1817 holm 1.0000  MDE 3.322
+C shoreline  full-covariance rule mu=30             diff -0.674 [-2.536,+0.794] (-11.4 %) p 0.4765 holm 1.0000  MDE 2.413
+C shoreline  reference-aware rule (tuned)           diff -3.310 [-5.561,-1.495] (-56.2 %) p 0.0000 holm 0.0020  MDE 2.919
+C shoreline  dither only in dropouts                diff -3.681 [-6.211,-1.617] (-62.5 %) p 0.0000 holm 0.0020  MDE 3.295
+C shoreline  two-role rule (tuned)                  diff -3.179 [-5.391,-1.443] (-54.0 %) p 0.0000 holm 0.0020  MDE 2.869
+C shoreline  learned residual, first (seed 0)       diff -0.667 [-2.093,+0.261] (-11.3 %) p 0.3577 holm 1.0000  MDE 1.736
+C shoreline  learned residual, improved (seed 0)    diff -3.323 [-5.887,-1.257] (-56.4 %) p 0.0000 holm 0.0020  MDE 3.339
+E            two-role rule vs dither only in dropouts diff +0.041 [-0.035,+0.123] (+6.3 %) p 0.3180 holm 0.6360  MDE 0.112
+E            reference-aware rule vs dither only in dropouts diff +0.003 [-0.094,+0.103] (+0.4 %) p 0.9555 holm 0.9555  MDE 0.141
+E            two-role rule vs diagonal rule mu=30   diff -0.176 [-0.295,-0.082] (-20.4 %) p 0.0002 holm 0.0007  MDE 0.152
+E            dither only in dropouts vs diagonal rule mu=30 diff -0.218 [-0.338,-0.118] (-25.1 %) p 0.0000 holm 0.0002  MDE 0.157
+D            mean-only observation                  diff +0.021 [-0.036,+0.083] (+2.2 %) p 0.4938 holm 1.0000  MDE 0.085
+D            no hazard inputs                       diff +0.034 [-0.033,+0.105] (+3.4 %) p 0.3523 holm 1.0000  MDE 0.100
+D            no rule suggestion                     diff -0.018 [-0.090,+0.055] (-1.8 %) p 0.6386 holm 1.0000  MDE 0.104
+D            unconstrained (task reward only)       diff -0.067 [-0.142,+0.004] (-6.7 %) p 0.0764 holm 0.4584  MDE 0.104
+D            budget 0.9 m                           diff +0.008 [-0.065,+0.083] (+0.8 %) p 0.8377 holm 1.0000  MDE 0.105
+D            budget 0.6 m                           diff -0.043 [-0.117,+0.028] (-4.4 %) p 0.2524 holm 1.0000  MDE 0.104
+D            improved residual without paired reward (2 seeds) diff -0.091 [-0.194,+0.004] (-11.6 %) p 0.0119 holm 0.0239  seed sd 0.000
+D            improved residual without shaping (2 seeds) diff -0.013 [-0.083,+0.069] (-1.6 %) p 0.6703 holm 0.6703  seed sd 0.000

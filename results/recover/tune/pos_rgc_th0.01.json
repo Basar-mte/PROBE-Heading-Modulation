@@ -1,0 +1,1 @@
+{"name": "pos_rgc_th0.01", "task": {"name": "pos_rgc_th0.01", "est": "pos", "pol": "never", "probe": {"mode": "rgc", "theta": 0.01}}, "loss": 23.8317097638998, "drift": 0.511706444347421, "drift_settled": 0.42192994353888924, "path": 0.32464928395730264, "heading": 10.460900738958452, "secs": 691.7510027885437}

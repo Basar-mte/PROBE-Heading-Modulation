@@ -1,0 +1,43 @@
+V1_03_difficult: streaming 801 MB (compressed) of 801 MB
+  52/801 MB  0.3 MB/s
+  105/801 MB  0.4 MB/s
+  157/801 MB  0.4 MB/s
+  210/801 MB  0.4 MB/s
+  262/801 MB  0.4 MB/s
+  315/801 MB  0.4 MB/s
+  367/801 MB  0.4 MB/s
+  419/801 MB  0.4 MB/s
+  472/801 MB  0.4 MB/s
+  524/801 MB  0.4 MB/s
+  577/801 MB  0.4 MB/s
+  629/801 MB  0.4 MB/s
+  682/801 MB  0.4 MB/s
+  734/801 MB  0.4 MB/s
+  786/801 MB  0.4 MB/s
+  V1_03_difficult: mav0/imu0/data.csv -> imu0.csv (3.0 MB)
+  V1_03_difficult: mav0/state_groundtruth_estimate0/data.csv -> groundtruth.csv (3.6 MB)
+V1_01_easy: streaming 1150 MB (compressed) of 1150 MB
+  52/1150 MB  0.5 MB/s
+  105/1150 MB  0.6 MB/s
+  157/1150 MB  0.6 MB/s
+  210/1150 MB  0.6 MB/s
+  262/1150 MB  0.6 MB/s
+  315/1150 MB  0.6 MB/s
+  367/1150 MB  0.5 MB/s
+  419/1150 MB  0.5 MB/s
+  472/1150 MB  0.5 MB/s
+  524/1150 MB  0.5 MB/s
+  577/1150 MB  0.5 MB/s
+  629/1150 MB  0.5 MB/s
+  interrupted at 664 MB: TimeoutError('The read operation timed out'); resuming
+  682/1150 MB  0.4 MB/s
+  734/1150 MB  0.4 MB/s
+  786/1150 MB  0.4 MB/s
+  839/1150 MB  0.4 MB/s
+  891/1150 MB  0.4 MB/s
+  944/1150 MB  0.4 MB/s
+  996/1150 MB  0.5 MB/s
+  1049/1150 MB  0.5 MB/s
+  1101/1150 MB  0.5 MB/s
+  V1_01_easy: mav0/imu0/data.csv -> imu0.csv (4.1 MB)
+  V1_01_easy: mav0/state_groundtruth_estimate0/data.csv -> groundtruth.csv (4.9 MB)

@@ -1,0 +1,1 @@
+env_warehouse_agent_v2_s0      n=128  ret   -71.68  yaw dev  23.5 deg  probe cost 0.260  drift 1.497 [1.324,1.676] m  path RMS 0.817  w err 0.417  probing 0.25  n_drop 1.75  [544s]

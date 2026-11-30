@@ -1,0 +1,44 @@
+code b57535e0bc67: 21 tasks to run
+always_A120                    n=192  ret  -180.00  yaw dev  85.5 deg  probe cost 2.508  drift 0.631 [0.509,0.763] m  path RMS 0.432  w err 0.319  probing 1.00  n_drop 2.85  [435s]
+done always_A120 in 435s
+rob_sig0.3_analytic30          n=192  ret   -55.90  yaw dev  17.6 deg  probe cost 0.158  drift 0.786 [0.635,0.959] m  path RMS 0.522  w err 0.332  probing 0.41  n_drop 1.44  [437s]
+done rob_sig0.3_analytic30 in 437s
+rob_sig0.3_never               n=192  ret   -76.62  yaw dev   1.3 deg  probe cost 0.013  drift 1.010 [0.797,1.241] m  path RMS 0.650  w err 0.424  probing 0.00  n_drop 1.22  [438s]
+done rob_sig0.3_never in 438s
+abl_tworole_fixedA             n=192  ret   -40.01  yaw dev  20.5 deg  probe cost 0.228  drift 0.659 [0.534,0.785] m  path RMS 0.452  w err 0.397  probing 0.11  n_drop 1.27  [471s]
+done abl_tworole_fixedA in 472s
+abl_tworole_nocar              n=192  ret   -85.51  yaw dev   2.0 deg  probe cost 0.014  drift 1.054 [0.829,1.284] m  path RMS 0.674  w err 0.427  probing 0.02  n_drop 1.22  [473s]
+done abl_tworole_nocar in 473s
+abl_tworole_noinfo             n=192  ret   -40.57  yaw dev  18.5 deg  probe cost 0.197  drift 0.705 [0.547,0.855] m  path RMS 0.463  w err 0.400  probing 0.09  n_drop 1.30  [474s]
+done abl_tworole_noinfo in 474s
+abl_tworole_noturn             n=192  ret   -39.84  yaw dev  18.7 deg  probe cost 0.199  drift 0.687 [0.537,0.833] m  path RMS 0.456  w err 0.398  probing 0.10  n_drop 1.30  [479s]
+done abl_tworole_noturn in 479s
+rob_sig0.8_never               n=192  ret   -95.36  yaw dev   1.3 deg  probe cost 0.013  drift 1.131 [0.880,1.389] m  path RMS 0.707  w err 0.442  probing 0.00  n_drop 1.26  [729s]
+done rob_sig0.8_never in 729s
+rob_sig0.3_dropdither          n=192  ret   -37.25  yaw dev  20.3 deg  probe cost 0.230  drift 0.551 [0.438,0.664] m  path RMS 0.394  w err 0.391  probing 0.09  n_drop 1.35  [730s]
+done rob_sig0.3_dropdither in 730s
+rob_sig0.8_analytic30          n=192  ret   -77.60  yaw dev  18.0 deg  probe cost 0.166  drift 0.958 [0.753,1.166] m  path RMS 0.624  w err 0.377  probing 0.28  n_drop 1.41  [732s]
+done rob_sig0.8_analytic30 in 732s
+rob_sig0.3_tworole             n=192  ret   -33.60  yaw dev  18.6 deg  probe cost 0.192  drift 0.602 [0.478,0.722] m  path RMS 0.412  w err 0.387  probing 0.13  n_drop 1.31  [772s]
+done rob_sig0.3_tworole in 772s
+rob_sig0.8_dropdither          n=192  ret   -49.30  yaw dev  20.1 deg  probe cost 0.225  drift 0.743 [0.592,0.893] m  path RMS 0.498  w err 0.418  probing 0.09  n_drop 1.36  [737s]
+done rob_sig0.8_dropdither in 737s
+rob_klo_never                  n=192  ret  -102.49  yaw dev   1.2 deg  probe cost 0.013  drift 1.081 [0.849,1.331] m  path RMS 0.712  w err 0.603  probing 0.00  n_drop 1.23  [733s]
+done rob_klo_never in 733s
+rob_sig0.8_tworole             n=192  ret   -49.42  yaw dev  19.1 deg  probe cost 0.207  drift 0.775 [0.604,0.948] m  path RMS 0.508  w err 0.417  probing 0.10  n_drop 1.30  [768s]
+done rob_sig0.8_tworole in 769s
+rob_klo_dropdither             n=192  ret   -43.69  yaw dev  20.3 deg  probe cost 0.229  drift 0.624 [0.493,0.758] m  path RMS 0.433  w err 0.566  probing 0.09  n_drop 1.37  [772s]
+rob_klo_analytic30             n=192  ret   -71.14  yaw dev  20.7 deg  probe cost 0.209  drift 0.901 [0.704,1.126] m  path RMS 0.575  w err 0.455  probing 0.36  n_drop 1.38  [774s]
+done rob_klo_dropdither in 772s
+done rob_klo_analytic30 in 774s
+rob_khi_never                  n=192  ret   -75.27  yaw dev   1.3 deg  probe cost 0.013  drift 0.991 [0.788,1.208] m  path RMS 0.646  w err 0.343  probing 0.00  n_drop 1.26  [765s]
+done rob_khi_never in 765s
+rob_khi_analytic30             n=192  ret   -63.58  yaw dev  16.6 deg  probe cost 0.143  drift 0.883 [0.709,1.075] m  path RMS 0.579  w err 0.298  probing 0.34  n_drop 1.36  [765s]
+done rob_khi_analytic30 in 765s
+rob_khi_dropdither             n=192  ret   -44.99  yaw dev  20.1 deg  probe cost 0.226  drift 0.662 [0.523,0.800] m  path RMS 0.451  w err 0.323  probing 0.09  n_drop 1.35  [765s]
+done rob_khi_dropdither in 765s
+rob_klo_tworole                n=192  ret   -40.63  yaw dev  19.1 deg  probe cost 0.200  drift 0.653 [0.513,0.785] m  path RMS 0.442  w err 0.553  probing 0.12  n_drop 1.27  [792s]
+done rob_klo_tworole in 792s
+rob_khi_tworole                n=192  ret   -42.64  yaw dev  18.9 deg  probe cost 0.202  drift 0.727 [0.574,0.877] m  path RMS 0.480  w err 0.323  probing 0.11  n_drop 1.28  [766s]
+done rob_khi_tworole in 766s
+ALL DONE

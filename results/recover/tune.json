@@ -1,0 +1,469 @@
+{
+ "rows": [
+  {
+   "name": "pos_dropdither_A105",
+   "task": {
+    "name": "pos_dropdither_A105",
+    "est": "pos",
+    "pol": "dropdither",
+    "A": 105.0
+   },
+   "loss": 20.541988599760785,
+   "drift": 0.4613290555166616,
+   "drift_settled": 0.34834316928906756,
+   "path": 0.27507354751162133,
+   "heading": 17.711257303956746,
+   "secs": 675.3030562400818
+  },
+  {
+   "name": "pos_dropdither_A120",
+   "task": {
+    "name": "pos_dropdither_A120",
+    "est": "pos",
+    "pol": "dropdither",
+    "A": 120.0
+   },
+   "loss": 20.498794629204035,
+   "drift": 0.48449018735202465,
+   "drift_settled": 0.3569500886863588,
+   "path": 0.25620807467632095,
+   "heading": 20.241649848956687,
+   "secs": 676.2254588603973
+  },
+  {
+   "name": "pos_dropdither_A60",
+   "task": {
+    "name": "pos_dropdither_A60",
+    "est": "pos",
+    "pol": "dropdither",
+    "A": 60.0
+   },
+   "loss": 15.924710882060102,
+   "drift": 0.4817216206727575,
+   "drift_settled": 0.35610386834773666,
+   "path": 0.29528055644070855,
+   "heading": 10.644890164221588,
+   "secs": 681.7295231819153
+  },
+  {
+   "name": "pos_dropdither_A75",
+   "task": {
+    "name": "pos_dropdither_A75",
+    "est": "pos",
+    "pol": "dropdither",
+    "A": 75.0
+   },
+   "loss": 22.522903010113,
+   "drift": 0.5485540304824642,
+   "drift_settled": 0.40368141414182634,
+   "path": 0.31648975412983227,
+   "heading": 13.464216093023326,
+   "secs": 685.0386755466461
+  },
+  {
+   "name": "pos_dropdither_A90",
+   "task": {
+    "name": "pos_dropdither_A90",
+    "est": "pos",
+    "pol": "dropdither",
+    "A": 90.0
+   },
+   "loss": 29.777454293470353,
+   "drift": 0.44080023037288113,
+   "drift_settled": 0.36956884503280407,
+   "path": 0.3157411169995091,
+   "heading": 15.638015101904628,
+   "secs": 695.1730225086212
+  },
+  {
+   "name": "pos_mn",
+   "task": {
+    "name": "pos_mn",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "mn"
+    }
+   },
+   "loss": 27.449551350775934,
+   "drift": 0.47959994214732005,
+   "drift_settled": 0.37289442119646193,
+   "path": 0.2908884265907888,
+   "heading": 20.253910274374284,
+   "secs": 697.5060334205627
+  },
+  {
+   "name": "pos_never",
+   "task": {
+    "name": "pos_never",
+    "est": "pos",
+    "pol": "never"
+   },
+   "loss": 22.970645520104956,
+   "drift": 0.5256157533283673,
+   "drift_settled": 0.4425847495186832,
+   "path": 0.36800868680052856,
+   "heading": 1.1861925533956788,
+   "secs": 676.2374527454376
+  },
+  {
+   "name": "pos_rgc_th0.0003",
+   "task": {
+    "name": "pos_rgc_th0.0003",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "rgc",
+     "theta": 0.0003
+    }
+   },
+   "loss": 32.98333403787448,
+   "drift": 0.5198556791117025,
+   "drift_settled": 0.42649256303335,
+   "path": 0.3210615405412828,
+   "heading": 16.75109436565388,
+   "secs": 675.1579086780548
+  },
+  {
+   "name": "pos_rgc_th0.001",
+   "task": {
+    "name": "pos_rgc_th0.001",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "rgc",
+     "theta": 0.001
+    }
+   },
+   "loss": 28.044823763316128,
+   "drift": 0.5754108797869054,
+   "drift_settled": 0.4272489970808741,
+   "path": 0.33417485996647694,
+   "heading": 15.505031978071708,
+   "secs": 694.3447465896606
+  },
+  {
+   "name": "pos_rgc_th0.003",
+   "task": {
+    "name": "pos_rgc_th0.003",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "rgc",
+     "theta": 0.003
+    }
+   },
+   "loss": 36.80052270158671,
+   "drift": 0.5400188385201371,
+   "drift_settled": 0.4547951536015617,
+   "path": 0.3674111101100885,
+   "heading": 13.274463269289015,
+   "secs": 718.10915184021
+  },
+  {
+   "name": "pos_rgc_th0.01",
+   "task": {
+    "name": "pos_rgc_th0.01",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "rgc",
+     "theta": 0.01
+    }
+   },
+   "loss": 23.8317097638998,
+   "drift": 0.511706444347421,
+   "drift_settled": 0.42192994353888924,
+   "path": 0.32464928395730264,
+   "heading": 10.460900738958452,
+   "secs": 691.7510027885437
+  },
+  {
+   "name": "pos_rgc_th0.03",
+   "task": {
+    "name": "pos_rgc_th0.03",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "rgc",
+     "theta": 0.03
+    }
+   },
+   "loss": 22.251527563205983,
+   "drift": 0.5307617378078339,
+   "drift_settled": 0.409886170164629,
+   "path": 0.32414874781631925,
+   "heading": 8.15390588860712,
+   "secs": 645.4118831157684
+  },
+  {
+   "name": "pos_rgc_th0.1",
+   "task": {
+    "name": "pos_rgc_th0.1",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "rgc",
+     "theta": 0.1
+    }
+   },
+   "loss": 26.13306223097345,
+   "drift": 0.5293136560223108,
+   "drift_settled": 0.4856824954627584,
+   "path": 0.3620772260266152,
+   "heading": 5.68912046186352,
+   "secs": 643.7482597827911
+  },
+  {
+   "name": "pos_rgs_th0.0003",
+   "task": {
+    "name": "pos_rgs_th0.0003",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "rgs",
+     "theta": 0.0003
+    }
+   },
+   "loss": 30.549864656407795,
+   "drift": 0.5061440137753369,
+   "drift_settled": 0.3461951475635585,
+   "path": 0.3103607694664786,
+   "heading": 17.978990631610092,
+   "secs": 639.8938307762146
+  },
+  {
+   "name": "pos_rgs_th0.001",
+   "task": {
+    "name": "pos_rgs_th0.001",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "rgs",
+     "theta": 0.001
+    }
+   },
+   "loss": 21.439067090839945,
+   "drift": 0.4984868601795415,
+   "drift_settled": 0.35501110024171717,
+   "path": 0.2930428094176724,
+   "heading": 16.14647854691951,
+   "secs": 642.0310974121094
+  },
+  {
+   "name": "pos_rgs_th0.003",
+   "task": {
+    "name": "pos_rgs_th0.003",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "rgs",
+     "theta": 0.003
+    }
+   },
+   "loss": 20.3849599342574,
+   "drift": 0.45823364029381225,
+   "drift_settled": 0.36132125410034904,
+   "path": 0.29801116801995114,
+   "heading": 14.336755199344893,
+   "secs": 631.7587192058563
+  },
+  {
+   "name": "pos_rgs_th0.01",
+   "task": {
+    "name": "pos_rgs_th0.01",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "rgs",
+     "theta": 0.01
+    }
+   },
+   "loss": 20.137827622351008,
+   "drift": 0.4316437064196239,
+   "drift_settled": 0.3739318775170381,
+   "path": 0.30418786394170344,
+   "heading": 11.618644364326897,
+   "secs": 223.29723238945007
+  },
+  {
+   "name": "pos_rgs_th0.03",
+   "task": {
+    "name": "pos_rgs_th0.03",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "rgs",
+     "theta": 0.03
+    }
+   },
+   "loss": 15.961624446172832,
+   "drift": 0.4769833052720282,
+   "drift_settled": 0.3499601545072475,
+   "path": 0.2912400939559118,
+   "heading": 8.769370947820182,
+   "secs": 216.3235638141632
+  },
+  {
+   "name": "pos_rgs_th0.1",
+   "task": {
+    "name": "pos_rgs_th0.1",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "rgs",
+     "theta": 0.1
+    }
+   },
+   "loss": 25.330882564219905,
+   "drift": 0.4691999201207216,
+   "drift_settled": 0.38568910089159153,
+   "path": 0.3584375872167071,
+   "heading": 6.64149789239173,
+   "secs": 216.0944516658783
+  },
+  {
+   "name": "pos_tgc_T0.5",
+   "task": {
+    "name": "pos_tgc_T0.5",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "tgc",
+     "T_on": 0.5
+    }
+   },
+   "loss": 21.197682370734057,
+   "drift": 0.4896273926185395,
+   "drift_settled": 0.3515248742031624,
+   "path": 0.26222817450472474,
+   "heading": 17.93201788461917,
+   "secs": 636.6799199581146
+  },
+  {
+   "name": "pos_tgc_T1",
+   "task": {
+    "name": "pos_tgc_T1",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "tgc",
+     "T_on": 1.0
+    }
+   },
+   "loss": 23.981663437196875,
+   "drift": 0.49660025508400985,
+   "drift_settled": 0.41940705454908217,
+   "path": 0.31008055688621955,
+   "heading": 16.37269059434335,
+   "secs": 668.3236782550812
+  },
+  {
+   "name": "pos_tgc_T2",
+   "task": {
+    "name": "pos_tgc_T2",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "tgc",
+     "T_on": 2.0
+    }
+   },
+   "loss": 34.38394234322897,
+   "drift": 0.529665334256591,
+   "drift_settled": 0.4198362042758344,
+   "path": 0.34962075008807836,
+   "heading": 12.52953367638582,
+   "secs": 637.5743927955627
+  },
+  {
+   "name": "pos_tgc_T3",
+   "task": {
+    "name": "pos_tgc_T3",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "tgc",
+     "T_on": 3.0
+    }
+   },
+   "loss": 27.00340000262767,
+   "drift": 0.5679151755770074,
+   "drift_settled": 0.43600279803970493,
+   "path": 0.3270435299485967,
+   "heading": 9.10956296793166,
+   "secs": 640.638263463974
+  },
+  {
+   "name": "pos_tgc_T4",
+   "task": {
+    "name": "pos_tgc_T4",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "tgc",
+     "T_on": 4.0
+    }
+   },
+   "loss": 25.52644420859494,
+   "drift": 0.5571328622461079,
+   "drift_settled": 0.4441882726185233,
+   "path": 0.3553155176603788,
+   "heading": 6.938377143056655,
+   "secs": 636.2988777160645
+  },
+  {
+   "name": "pos_tgc_T6",
+   "task": {
+    "name": "pos_tgc_T6",
+    "est": "pos",
+    "pol": "never",
+    "probe": {
+     "mode": "tgc",
+     "T_on": 6.0
+    }
+   },
+   "loss": 29.498828742947552,
+   "drift": 0.5869532261062603,
+   "drift_settled": 0.45168467747860386,
+   "path": 0.3754865495979655,
+   "heading": 4.636146020418683,
+   "secs": 656.0369930267334
+  }
+ ],
+ "best": {
+  "pos_dropdither_A": {
+   "name": "pos_dropdither_A60",
+   "est": "pos",
+   "pol": "dropdither",
+   "A": 60.0
+  },
+  "pos_rgc_th": {
+   "name": "pos_rgc_th0.03",
+   "est": "pos",
+   "pol": "never",
+   "probe": {
+    "mode": "rgc",
+    "theta": 0.03
+   }
+  },
+  "pos_tgc_T": {
+   "name": "pos_tgc_T0.5",
+   "est": "pos",
+   "pol": "never",
+   "probe": {
+    "mode": "tgc",
+    "T_on": 0.5
+   }
+  },
+  "pos_rgs_th": {
+   "name": "pos_rgs_th0.03",
+   "est": "pos",
+   "pol": "never",
+   "probe": {
+    "mode": "rgs",
+    "theta": 0.03
+   }
+  }
+ }
+}

@@ -1,0 +1,41 @@
+{"epoch": 0, "ret": -45.9923, "drift": 0.637, "yaw_dev": 21.3229, "path_rms": 0.4569, "alpha": 0.1, "wall": 439.1931, "lam": 5.0, "twin_drift": 0.7609, "eval_ret": -37.0298, "eval_drift": 0.7791, "eval_yaw_dev": 24.0707}
+{"epoch": 1, "ret": -79.8224, "drift": 0.6648, "yaw_dev": 21.5578, "path_rms": 0.4681, "alpha": 0.0754, "wall": 1244.2905, "lam": 5.0, "twin_drift": 0.5179}
+{"epoch": 2, "ret": -49.3773, "drift": 0.9343, "yaw_dev": 22.3886, "path_rms": 0.525, "alpha": 0.0582, "wall": 1834.3824, "lam": 5.0, "twin_drift": 0.8339}
+{"epoch": 3, "ret": -60.8503, "drift": 0.9178, "yaw_dev": 20.063, "path_rms": 0.5528, "alpha": 0.045, "wall": 2670.7923, "lam": 5.0, "twin_drift": 0.7548}
+{"epoch": 4, "ret": -58.9709, "drift": 0.9676, "yaw_dev": 19.8285, "path_rms": 0.5743, "alpha": 0.0349, "wall": 3731.9122, "lam": 5.0, "twin_drift": 0.7608}
+{"epoch": 5, "ret": -32.8033, "drift": 0.7394, "yaw_dev": 19.5161, "path_rms": 0.4297, "alpha": 0.0272, "wall": 4942.7124, "lam": 5.0, "twin_drift": 0.663, "eval_ret": -31.9299, "eval_drift": 0.5864, "eval_yaw_dev": 17.6696}
+{"epoch": 6, "ret": -141.0861, "drift": 0.9654, "yaw_dev": 18.962, "path_rms": 0.677, "alpha": 0.0213, "wall": 5882.723, "lam": 5.0, "twin_drift": 0.9261}
+{"epoch": 7, "ret": -30.6751, "drift": 0.4616, "yaw_dev": 14.9842, "path_rms": 0.3334, "alpha": 0.0168, "wall": 6532.2773, "lam": 5.0, "twin_drift": 0.522}
+{"epoch": 8, "ret": -50.2892, "drift": 0.7961, "yaw_dev": 18.7425, "path_rms": 0.4823, "alpha": 0.0133, "wall": 7134.8504, "lam": 5.0, "twin_drift": 0.6912}
+{"epoch": 9, "ret": -39.9305, "drift": 0.5917, "yaw_dev": 17.6134, "path_rms": 0.4339, "alpha": 0.0106, "wall": 7695.8589, "lam": 5.0, "twin_drift": 0.473}
+{"epoch": 10, "ret": -33.5211, "drift": 0.7116, "yaw_dev": 17.1711, "path_rms": 0.4565, "alpha": 0.0085, "wall": 8240.2736, "lam": 5.0, "twin_drift": 0.6373, "eval_ret": -49.5309, "eval_drift": 0.6382, "eval_yaw_dev": 17.8101}
+{"epoch": 11, "ret": -49.7238, "drift": 0.6161, "yaw_dev": 15.9352, "path_rms": 0.4879, "alpha": 0.0069, "wall": 8784.3333, "lam": 5.0, "twin_drift": 0.5288}
+{"epoch": 12, "ret": -48.6907, "drift": 0.8559, "yaw_dev": 20.0387, "path_rms": 0.5091, "alpha": 0.0056, "wall": 8902.4869, "lam": 5.0, "twin_drift": 0.6511}
+{"epoch": 13, "ret": -36.4724, "drift": 0.4733, "yaw_dev": 15.4672, "path_rms": 0.3415, "alpha": 0.0046, "wall": 9008.1673, "lam": 5.0, "twin_drift": 0.4919}
+{"epoch": 14, "ret": -33.8903, "drift": 0.6857, "yaw_dev": 18.7885, "path_rms": 0.4314, "alpha": 0.004, "wall": 9122.4124, "lam": 5.0, "twin_drift": 0.6958}
+{"epoch": 15, "ret": -20.7739, "drift": 0.4102, "yaw_dev": 15.9422, "path_rms": 0.3448, "alpha": 0.0037, "wall": 9235.8162, "lam": 5.0, "twin_drift": 0.4688, "eval_ret": -32.7689, "eval_drift": 0.6066, "eval_yaw_dev": 16.5667}
+{"epoch": 16, "ret": -27.291, "drift": 0.5212, "yaw_dev": 16.1876, "path_rms": 0.3815, "alpha": 0.0035, "wall": 9393.2195, "lam": 5.0, "twin_drift": 0.4064}
+{"epoch": 17, "ret": -53.5358, "drift": 0.789, "yaw_dev": 18.3788, "path_rms": 0.5233, "alpha": 0.0036, "wall": 9507.5723, "lam": 5.0, "twin_drift": 0.8252}
+{"epoch": 18, "ret": -34.1955, "drift": 0.6512, "yaw_dev": 16.6872, "path_rms": 0.4487, "alpha": 0.0034, "wall": 9645.2074, "lam": 5.0, "twin_drift": 0.5347}
+{"epoch": 19, "ret": -109.0615, "drift": 0.7869, "yaw_dev": 18.4643, "path_rms": 0.6034, "alpha": 0.0033, "wall": 9760.6665, "lam": 5.0, "twin_drift": 0.6737}
+{"epoch": 20, "ret": -86.1821, "drift": 0.9729, "yaw_dev": 19.6409, "path_rms": 0.6366, "alpha": 0.0033, "wall": 9866.0905, "lam": 5.0, "twin_drift": 0.8889, "eval_ret": -72.7991, "eval_drift": 0.9462, "eval_yaw_dev": 17.7969}
+{"epoch": 21, "ret": -26.9562, "drift": 0.5364, "yaw_dev": 16.0823, "path_rms": 0.3879, "alpha": 0.0031, "wall": 10011.483, "lam": 5.0, "twin_drift": 0.4885}
+{"epoch": 22, "ret": -74.8594, "drift": 0.6775, "yaw_dev": 16.4504, "path_rms": 0.4822, "alpha": 0.003, "wall": 10171.5515, "lam": 5.0, "twin_drift": 0.7624}
+{"epoch": 23, "ret": -20.6637, "drift": 0.3509, "yaw_dev": 14.1092, "path_rms": 0.2877, "alpha": 0.0035, "wall": 10421.2696, "lam": 5.0, "twin_drift": 0.3309}
+{"epoch": 24, "ret": -31.283, "drift": 0.5441, "yaw_dev": 18.3928, "path_rms": 0.378, "alpha": 0.0039, "wall": 10930.0399, "lam": 5.0, "twin_drift": 0.5189}
+{"epoch": 25, "ret": -57.1414, "drift": 0.7242, "yaw_dev": 18.2843, "path_rms": 0.4959, "alpha": 0.0044, "wall": 11424.1943, "lam": 5.0, "twin_drift": 0.5572, "eval_ret": -18.1679, "eval_drift": 0.4937, "eval_yaw_dev": 17.7622}
+{"epoch": 26, "ret": -64.5483, "drift": 0.7581, "yaw_dev": 16.0473, "path_rms": 0.4981, "alpha": 0.0045, "wall": 12127.3225, "lam": 5.0, "twin_drift": 0.7069}
+{"epoch": 27, "ret": -27.8707, "drift": 0.653, "yaw_dev": 18.8844, "path_rms": 0.4307, "alpha": 0.0044, "wall": 12653.334, "lam": 5.0, "twin_drift": 0.5524}
+{"epoch": 28, "ret": -45.7828, "drift": 0.8403, "yaw_dev": 19.3399, "path_rms": 0.488, "alpha": 0.0036, "wall": 13181.2569, "lam": 5.0, "twin_drift": 0.8132}
+{"epoch": 29, "ret": -41.5925, "drift": 0.8819, "yaw_dev": 19.8734, "path_rms": 0.5008, "alpha": 0.0034, "wall": 13712.1423, "lam": 5.0, "twin_drift": 0.7449}
+{"epoch": 30, "ret": -47.7611, "drift": 0.8218, "yaw_dev": 16.8378, "path_rms": 0.4693, "alpha": 0.0035, "wall": 14246.0253, "lam": 5.0, "twin_drift": 0.5573, "eval_ret": -23.2897, "eval_drift": 0.6349, "eval_yaw_dev": 18.3844}
+{"epoch": 31, "ret": -37.4571, "drift": 0.7288, "yaw_dev": 19.4706, "path_rms": 0.445, "alpha": 0.0034, "wall": 14973.44, "lam": 5.0, "twin_drift": 0.67}
+{"epoch": 32, "ret": -59.2959, "drift": 0.7503, "yaw_dev": 17.5179, "path_rms": 0.5083, "alpha": 0.0035, "wall": 15488.8487, "lam": 5.0, "twin_drift": 0.6734}
+{"epoch": 33, "ret": -30.1531, "drift": 0.5618, "yaw_dev": 16.4688, "path_rms": 0.4231, "alpha": 0.0039, "wall": 15841.5273, "lam": 5.0, "twin_drift": 0.4376}
+{"epoch": 34, "ret": -20.2731, "drift": 0.4897, "yaw_dev": 15.6491, "path_rms": 0.3342, "alpha": 0.0037, "wall": 16128.7399, "lam": 5.0, "twin_drift": 0.4553}
+{"epoch": 35, "ret": -40.3524, "drift": 0.6977, "yaw_dev": 16.5896, "path_rms": 0.4796, "alpha": 0.0035, "wall": 16413.3415, "lam": 5.0, "twin_drift": 0.5703, "eval_ret": -41.5145, "eval_drift": 0.5692, "eval_yaw_dev": 14.6544}
+{"epoch": 36, "ret": -128.6499, "drift": 0.9879, "yaw_dev": 16.2525, "path_rms": 0.6649, "alpha": 0.0037, "wall": 16789.0977, "lam": 5.0, "twin_drift": 0.6907}
+{"epoch": 37, "ret": -31.8083, "drift": 0.6159, "yaw_dev": 15.8795, "path_rms": 0.393, "alpha": 0.0037, "wall": 17075.2124, "lam": 5.0, "twin_drift": 0.5894}
+{"epoch": 38, "ret": -73.2068, "drift": 0.9478, "yaw_dev": 19.1844, "path_rms": 0.6674, "alpha": 0.0039, "wall": 17364.5677, "lam": 5.0, "twin_drift": 0.819}
+{"epoch": 39, "ret": -30.5221, "drift": 0.5278, "yaw_dev": 15.4417, "path_rms": 0.3589, "alpha": 0.0039, "wall": 17742.7281, "lam": 5.0, "twin_drift": 0.5026, "eval_ret": -29.9413, "eval_drift": 0.5245, "eval_yaw_dev": 14.9261}
+done in 17860.691043376923 s

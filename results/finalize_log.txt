@@ -1,0 +1,36 @@
++ PROBE_N_EVAL=96
++ PROBE_N_REP=2
++ python -u experiments/eval_policies.py agent res_b090_s0 res_b075_s0 res_b060_s0 res_unc_s0 res_b075_s1 res_b075_s2 res_b075_s3 res_b075_s4 abs_b075_s0 abs_b075_s1 abs_b075_s2 abs_b075_s3 abs_b075_s4 res_meanonly_b075_s0 res_nohazard_b075_s0 res_norule_b075_s0
++ PROBE_N_EVAL=64
++ PROBE_N_REP=2
++ python -u experiments/eval_policies.py agent_envs res_b075_s0
++ python -u experiments/motifs.py res_b075_s0 64
++ python -u experiments/motifs.py analytic30 64
++ python experiments/fig_policies.py
+saved fronts, environments, learning_curves, map (where data exist)
++ python experiments/fig_estimator.py
+saved spectrum, convergence, step_drift_sensitivity
++ python experiments/fig_information.py
+saved identifiability, direction_law, frequency
++ python experiments/fig_schematics.py
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+'created' timestamp seems very low; regarding as unix timestamp
+'modified' timestamp seems very low; regarding as unix timestamp
+saved architecture, flowcharts, physics
++ python experiments/fig_snaps.py
+saved environments_render, dither_strip
++ python experiments/summarize_results.py
++ python experiments/stats_report.py
++ bash paper/build.sh
+129:! Missing $ inserted.
+130-<inserted text> 
+131-                $
+132-l.8 lab: learned residual (res_
+133-                               b075_s0) & 0.689 & -0.087 [-0.169, -0.025] & ...
+134-
+135:!  ==> Fatal error occurred, no output PDF file produced!
+136-Transcript written on manuscript.log.
+137-pdflatex: major issue: So far, you have not checked for MiKTeX updates.
++ set +x
+finalize done

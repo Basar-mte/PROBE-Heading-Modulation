@@ -1,0 +1,31 @@
+25 tuning tasks on 11 workers
+pos_rgc_th0.0003         loss   32.98 drift 0.520 settled 0.426 path 0.321 heading  16.8  [675s]
+pos_dropdither_A105      loss   20.54 drift 0.461 settled 0.348 path 0.275 heading  17.7  [675s]
+pos_never                loss   22.97 drift 0.526 settled 0.443 path 0.368 heading   1.2  [676s]
+pos_dropdither_A120      loss   20.50 drift 0.484 settled 0.357 path 0.256 heading  20.2  [676s]
+pos_dropdither_A60       loss   15.92 drift 0.482 settled 0.356 path 0.295 heading  10.6  [682s]
+pos_dropdither_A75       loss   22.52 drift 0.549 settled 0.404 path 0.316 heading  13.5  [685s]
+pos_rgc_th0.01           loss   23.83 drift 0.512 settled 0.422 path 0.325 heading  10.5  [692s]
+pos_rgc_th0.001          loss   28.04 drift 0.575 settled 0.427 path 0.334 heading  15.5  [694s]
+pos_dropdither_A90       loss   29.78 drift 0.441 settled 0.370 path 0.316 heading  15.6  [695s]
+pos_mn                   loss   27.45 drift 0.480 settled 0.373 path 0.291 heading  20.3  [698s]
+pos_rgc_th0.003          loss   36.80 drift 0.540 settled 0.455 path 0.367 heading  13.3  [718s]
+pos_tgc_T0.5             loss   21.20 drift 0.490 settled 0.352 path 0.262 heading  17.9  [637s]
+pos_rgc_th0.1            loss   26.13 drift 0.529 settled 0.486 path 0.362 heading   5.7  [644s]
+pos_tgc_T2               loss   34.38 drift 0.530 settled 0.420 path 0.350 heading  12.5  [638s]
+pos_rgc_th0.03           loss   22.25 drift 0.531 settled 0.410 path 0.324 heading   8.2  [645s]
+pos_tgc_T3               loss   27.00 drift 0.568 settled 0.436 path 0.327 heading   9.1  [641s]
+pos_tgc_T4               loss   25.53 drift 0.557 settled 0.444 path 0.355 heading   6.9  [636s]
+pos_rgs_th0.0003         loss   30.55 drift 0.506 settled 0.346 path 0.310 heading  18.0  [640s]
+pos_rgs_th0.001          loss   21.44 drift 0.498 settled 0.355 path 0.293 heading  16.1  [642s]
+pos_tgc_T1               loss   23.98 drift 0.497 settled 0.419 path 0.310 heading  16.4  [668s]
+pos_rgs_th0.003          loss   20.38 drift 0.458 settled 0.361 path 0.298 heading  14.3  [632s]
+pos_tgc_T6               loss   29.50 drift 0.587 settled 0.452 path 0.375 heading   4.6  [656s]
+pos_rgs_th0.03           loss   15.96 drift 0.477 settled 0.350 path 0.291 heading   8.8  [216s]
+pos_rgs_th0.1            loss   25.33 drift 0.469 settled 0.386 path 0.358 heading   6.6  [216s]
+pos_rgs_th0.01           loss   20.14 drift 0.432 settled 0.374 path 0.304 heading  11.6  [223s]
+selected pos_dropdither_A {'name': 'pos_dropdither_A60', 'est': 'pos', 'pol': 'dropdither', 'A': 60.0} loss 15.92
+selected pos_rgc_th {'name': 'pos_rgc_th0.03', 'est': 'pos', 'pol': 'never', 'probe': {'mode': 'rgc', 'theta': 0.03}} loss 22.25
+selected pos_tgc_T {'name': 'pos_tgc_T0.5', 'est': 'pos', 'pol': 'never', 'probe': {'mode': 'tgc', 'T_on': 0.5}} loss 21.20
+selected pos_rgs_th {'name': 'pos_rgs_th0.03', 'est': 'pos', 'pol': 'never', 'probe': {'mode': 'rgs', 'theta': 0.03}} loss 15.96
+ALL DONE

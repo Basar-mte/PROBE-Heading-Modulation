@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "C:\Users\mabas\OneDrive - Padakhep Manabik Unnayan Kendra\Desktop\Research\Drone with RL\experiments\eval_policies.py", line 134, in <module>
+    evaluate(f"env_{env_name}_agent_{tag}", rule, agent=agent, action_mode=args["mode"], obs_mode=args["obs"],
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+             env_kwargs=dict(environment=env_name, weights=dict(c_t=args.get("c_t", 1.0))))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\mabas\OneDrive - Padakhep Manabik Unnayan Kendra\Desktop\Research\Drone with RL\experiments\eval_policies.py", line 60, in evaluate
+    ret, cost, em = run_episode(env, pol)
+                    ~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\mabas\OneDrive - Padakhep Manabik Unnayan Kendra\Desktop\Research\Drone with RL\experiments\..\probe\rl\sac.py", line 144, in run_episode
+    obs2, r, c, done, info = env.step(a)
+                             ~~~~~~~~^^^
+  File "C:\Users\mabas\OneDrive - Padakhep Manabik Unnayan Kendra\Desktop\Research\Drone with RL\experiments\..\probe\env.py", line 146, in step
+    A, om, dv = self._decode(action)
+                ~~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\mabas\OneDrive - Padakhep Manabik Unnayan Kendra\Desktop\Research\Drone with RL\experiments\..\probe\env.py", line 141, in _decode
+    raise ValueError(self.action_mode)
+ValueError: residual_refaware

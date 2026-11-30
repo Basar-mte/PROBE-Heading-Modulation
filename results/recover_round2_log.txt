@@ -1,0 +1,29 @@
+16 selection tasks (192 training flights each) on 8 workers
+pos_rgs_th0.01           loss   17.93 drift 0.524 settled 0.383 path 0.300 heading  12.4  [827s]
+pos_never                loss   29.56 drift 0.579 settled 0.477 path 0.365 heading   1.3  [836s]
+pos_dropdither_A90       loss   20.16 drift 0.469 settled 0.368 path 0.287 heading  15.9  [836s]
+pos_dropdither_A120      loss   27.50 drift 0.499 settled 0.386 path 0.287 heading  20.3  [836s]
+pos_dropdither_A60       loss   27.09 drift 0.557 settled 0.446 path 0.345 heading  11.0  [837s]
+pos_dropdither_A45       loss   30.72 drift 0.552 settled 0.486 path 0.363 heading   8.4  [838s]
+pos_rgs_th0.001          loss   19.42 drift 0.519 settled 0.409 path 0.291 heading  17.0  [840s]
+pos_rgs_th0.003          loss   19.27 drift 0.529 settled 0.404 path 0.299 heading  15.0  [849s]
+pos_tgs_T3               loss   31.23 drift 0.584 settled 0.427 path 0.345 heading  11.2  [766s]
+pos_tgs_T2               loss   26.45 drift 0.518 settled 0.398 path 0.324 heading  14.4  [768s]
+pos_rgs_th0.03           loss   28.19 drift 0.589 settled 0.424 path 0.346 heading   9.7  [792s]
+pos_tgs_T1               loss   19.99 drift 0.502 settled 0.349 path 0.288 heading  18.0  [785s]
+pos_rgs_th0.1            loss   24.79 drift 0.541 settled 0.432 path 0.347 heading   6.8  [786s]
+pos_rgs_th0.3            loss   31.59 drift 0.541 settled 0.449 path 0.355 heading   4.3  [786s]
+pos_tgs_T4               loss   30.47 drift 0.547 settled 0.421 path 0.353 heading   8.3  [785s]
+pos_tgs_T6               loss   23.57 drift 0.512 settled 0.416 path 0.350 heading   4.6  [780s]
+selected pos_dropdither_A {'name': 'pos_dropdither_A90', 'est': 'pos', 'pol': 'dropdither', 'A': 90.0} loss 20.16
+selected pos_rgs_th {'name': 'pos_rgs_th0.01', 'est': 'pos', 'pol': 'never', 'probe': {'mode': 'rgs', 'theta': 0.01}} loss 17.93
+selected pos_tgs_T {'name': 'pos_tgs_T1', 'est': 'pos', 'pol': 'never', 'probe': {'mode': 'tgs', 'T_on': 1.0}} loss 19.99
+7 evaluation tasks on fresh seeds [779, 780]
+done base_never in 561s
+done base_dropdither in 561s
+done pos_dropdither120 in 623s
+done pos_never in 625s
+done pos_dropdither in 626s
+done pos_tgs in 627s
+done pos_rgs in 632s
+ALL DONE
