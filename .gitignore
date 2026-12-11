@@ -12,6 +12,11 @@ paper_ast/*.log
 # Third-party dataset: fetch with experiments/euroc_fetch.py (see README)
 data/euroc/
 
+# Third-party dataset: git clone https://github.com/syediu/nanobench data/nanobench (see experiments/exp20_nanobench.py)
+data/nanobench/
+# Third-party dataset: IDSIA nano-drone benchmark (see experiments/exp21_idsia.py for the download commands)
+data/idsia/
+
 # Manuscript (not published in this repository)
 paper/
 paper_ast/

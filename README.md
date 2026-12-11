@@ -98,6 +98,10 @@ python experiments/exp18_strengthen.py all 9; python experiments/exp18_feasibili
 # real flight data: EuRoC MAV (public, doi:10.3929/ethz-b-000690084); only the IMU and ground-truth CSVs are fetched
 python experiments/euroc_fetch.py V1_02_medium V1_03_difficult V1_01_easy   # or put the room zips in data/euroc and run euroc_extract_local.py
 python experiments/exp19_euroc.py; python experiments/fig_euroc.py; python experiments/exp19_text.py
+# real nano-quadrotor flight data: NanoBench (Crazyflie 2.1, BSD-3-Clause) and the IDSIA nano-drone benchmark (Crazyflie 2.1 Brushless)
+git clone https://github.com/syediu/nanobench data/nanobench && git -C data/nanobench checkout 934a1ab
+# IDSIA: the download commands for data/idsia/{processed,raw} and the pinned commits are in the docstring of exp21_idsia.py
+python experiments/exp20_nanobench.py; python experiments/exp21_idsia.py; python experiments/fig_nano_real.py
 # photoreal renders of the simulated scenes (Blender 4.5 LTS, CC0 Poly Haven assets, Menagerie Crazyflie mesh)
 python experiments/render_assets_fetch.py; python experiments/export_scenes.py
 blender -b -P experiments/blender_render.py -- <env> 192 1600 900          # per environment: lab warehouse forest urban shoreline
@@ -116,7 +120,7 @@ Background queues (`experiments/run_*.sh`) are lock-guarded: on Windows, stoppin
 - An IMU-only attitude filter absorbs the accelerometer bias into its tilt; feeding the true attitude to the estimator makes wind and bias falsely separable at constant heading.
 - The filter's wind must be a slow mean plus a zero-mean gust: a single Gauss-Markov state shrinks the mean, a single random walk wanders along the k-|w| direction a dither cannot resolve.
 - The slow attitude-filter error must be modelled and estimated, otherwise inertial integration over short dropouts is unrealistically good.
-- Nominal accelerometer noise 0.5 m/s^2 per 100 Hz sample and drag coefficient 0.3 1/s; both unmeasured for the airframe and swept.
+- Nominal accelerometer noise 0.5 m/s^2 per 100 Hz sample and drag coefficient 0.3 1/s; both swept. On two real Crazyflies (`exp20_nanobench.py`, `exp21_idsia.py`) the drag coefficient was 0.39-0.46 1/s and the equivalent white noise 0.25-0.57 m/s^2 at 1-4 s averaging; the per-sample residual understates it because the logged accelerometer is low-pass filtered.
 - A dither during a dropout helps by carouselling the body-fixed errors in the inertial channel, not by information: the benefit survives freezing the filter's wind and bias states and vanishes without inertial memory; squared drift is linear in the squared mean resultant of the dropout headings. An earlier information-based explanation failed its prediction test and is kept only as a rejected control (`ReferenceAwareRule`).
 - If the attitude filter is drag-aware, the wind filter must model the drag coefficient the attitude filter uses, or the probing benefit vanishes.
 - The 14-state filter integrates the position outside its state, so the drift a dropout leaves is never corrected. Carrying the position (`PosWindUKF`) halves the drift for every policy and beats every probing rule of the 14-state filter. On top of it a dither during dropouts still pays, but only in dropouts longer than a few seconds and in the tail. A held course keeps a constant body-fixed error recoverable at reacquisition, and a dither erases that signature.
