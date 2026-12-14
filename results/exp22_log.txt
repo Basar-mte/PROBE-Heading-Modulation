@@ -1,0 +1,47 @@
+cap=4.0 m=3.0 dither=True  dropout  7.40s (set  7.40) n_drop 1.00 settled 0.411 p99 yaw rate 4.26 [59s]
+cap=2.0 m=1.5 dither=True  dropout  7.40s (set  7.40) n_drop 1.00 settled 0.479 p99 yaw rate 2.91 [61s]
+cap=4.0 m=3.0 dither=False dropout  7.40s (set  7.40) n_drop 1.00 settled 0.551 p99 yaw rate 0.51 [61s]
+cap=2.0 m=1.5 dither=False dropout  7.40s (set  7.40) n_drop 1.00 settled 0.540 p99 yaw rate 0.60 [63s]
+cap=3.0 m=3.0 dither=False dropout  9.86s (set  9.87) n_drop 1.00 settled 0.859 p99 yaw rate 0.71 [66s]
+cap=3.0 m=3.0 dither=True  dropout  9.86s (set  9.87) n_drop 1.00 settled 0.662 p99 yaw rate 3.54 [66s]
+cap=2.0 m=2.0 dither=False dropout  9.86s (set  9.87) n_drop 1.00 settled 0.878 p99 yaw rate 0.62 [67s]
+cap=2.0 m=2.0 dither=True  dropout  9.86s (set  9.87) n_drop 1.00 settled 0.745 p99 yaw rate 3.01 [68s]
+cap=2.0 m=3.0 dither=False dropout 14.80s (set 14.80) n_drop 1.00 settled 1.678 p99 yaw rate 0.85 [77s]
+cap=2.0 m=3.0 dither=True  dropout 14.80s (set 14.80) n_drop 1.00 settled 1.392 p99 yaw rate 2.99 [81s]
+cap=3.0 m=2.0 dither=False dropout  6.57s (set  6.58) n_drop 1.00 settled 0.407 p99 yaw rate 0.57 [117s]
+cap=2.0 m=1.0 dither=False dropout  4.93s (set  4.93) n_drop 1.00 settled 0.249 p99 yaw rate 0.52 [118s]
+cap=3.0 m=2.0 dither=True  dropout  6.57s (set  6.58) n_drop 1.00 settled 0.343 p99 yaw rate 3.44 [121s]
+cap=3.0 m=1.5 dither=False dropout  4.93s (set  4.93) n_drop 1.00 settled 0.236 p99 yaw rate 0.41 [121s]
+cap=2.0 m=1.0 dither=True  dropout  4.93s (set  4.93) n_drop 1.00 settled 0.249 p99 yaw rate 2.79 [121s]
+cap=3.0 m=1.5 dither=True  dropout  4.93s (set  4.93) n_drop 1.00 settled 0.214 p99 yaw rate 3.40 [122s]
+cap=4.0 m=2.0 dither=False dropout  4.93s (set  4.93) n_drop 1.00 settled 0.229 p99 yaw rate 0.54 [122s]
+cap=4.0 m=2.0 dither=True  dropout  4.93s (set  4.93) n_drop 1.00 settled 0.197 p99 yaw rate 4.21 [123s]
+cap=2.0 m=0.75 dither=False dropout  3.70s (set  3.70) n_drop 1.00 settled 0.151 p99 yaw rate 0.38 [132s]
+cap=2.0 m=0.75 dither=True  dropout  3.70s (set  3.70) n_drop 1.00 settled 0.168 p99 yaw rate 2.71 [136s]
+cap=4.0 m=1.5 dither=False dropout  3.70s (set  3.70) n_drop 1.00 settled 0.134 p99 yaw rate 0.31 [169s]
+cap=3.0 m=0.75 dither=False dropout  2.46s (set  2.47) n_drop 1.00 settled 0.069 p99 yaw rate 0.22 [170s]
+cap=4.0 m=1.5 dither=True  dropout  3.70s (set  3.70) n_drop 1.00 settled 0.125 p99 yaw rate 4.18 [170s]
+cap=4.0 m=1.0 dither=True  dropout  2.46s (set  2.47) n_drop 1.00 settled 0.071 p99 yaw rate 4.18 [171s]
+cap=4.0 m=1.0 dither=False dropout  2.46s (set  2.47) n_drop 1.00 settled 0.067 p99 yaw rate 0.20 [171s]
+cap=3.0 m=1.0 dither=True  dropout  3.28s (set  3.29) n_drop 1.00 settled 0.117 p99 yaw rate 3.38 [171s]
+cap=3.0 m=0.75 dither=True  dropout  2.46s (set  2.47) n_drop 1.00 settled 0.078 p99 yaw rate 3.35 [171s]
+cap=3.0 m=1.0 dither=False dropout  3.28s (set  3.29) n_drop 1.00 settled 0.115 p99 yaw rate 0.24 [172s]
+cap=4.0 m=0.75 dither=False dropout  1.85s (set  1.85) n_drop 1.00 settled 0.039 p99 yaw rate 0.24 [175s]
+cap=4.0 m=0.75 dither=True  dropout  1.85s (set  1.85) n_drop 1.00 settled 0.049 p99 yaw rate 4.18 [176s]
+
+paired effect of the dither (settled drift):
+  cap 2.0 m=0.75 hold 0.151 -> dither 0.168 (+11.3 %, p=0.0696); predicted +9.5 %
+  cap 2.0 m=1.0 hold 0.249 -> dither 0.249 (-0.1 %, p=0.9861); predicted +1.7 %
+  cap 2.0 m=1.5 hold 0.540 -> dither 0.479 (-11.2 %, p=0.0038); predicted -13.9 %
+  cap 2.0 m=2.0 hold 0.878 -> dither 0.745 (-15.1 %, p=0.0010); predicted -23.8 %
+  cap 2.0 m=3.0 hold 1.678 -> dither 1.392 (-17.0 %, p=0.0000); predicted -34.0 %
+  cap 3.0 m=0.75 hold 0.069 -> dither 0.078 (+13.2 %, p=0.0089); predicted +10.0 %
+  cap 3.0 m=1.0 hold 0.115 -> dither 0.117 (+1.0 %, p=0.8488); predicted +3.1 %
+  cap 3.0 m=1.5 hold 0.236 -> dither 0.214 (-9.0 %, p=0.0555); predicted -10.6 %
+  cap 3.0 m=2.0 hold 0.407 -> dither 0.343 (-15.6 %, p=0.0007); predicted -19.8 %
+  cap 3.0 m=3.0 hold 0.859 -> dither 0.662 (-23.0 %, p=0.0000); predicted -30.7 %
+  cap 4.0 m=0.75 hold 0.039 -> dither 0.049 (+24.4 %, p=0.0000); predicted +9.6 %
+  cap 4.0 m=1.0 hold 0.067 -> dither 0.071 (+6.1 %, p=0.2330); predicted +3.6 %
+  cap 4.0 m=1.5 hold 0.134 -> dither 0.125 (-6.7 %, p=0.1892); predicted -8.0 %
+  cap 4.0 m=2.0 hold 0.229 -> dither 0.197 (-14.1 %, p=0.0078); predicted -16.2 %
+  cap 4.0 m=3.0 hold 0.551 -> dither 0.411 (-25.4 %, p=0.0000); predicted -27.0 %

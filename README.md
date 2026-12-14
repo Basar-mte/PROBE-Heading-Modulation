@@ -102,6 +102,13 @@ python experiments/exp19_euroc.py; python experiments/fig_euroc.py; python exper
 git clone https://github.com/syediu/nanobench data/nanobench && git -C data/nanobench checkout 934a1ab
 # IDSIA: the download commands for data/idsia/{processed,raw} and the pinned commits are in the docstring of exp21_idsia.py
 python experiments/exp20_nanobench.py; python experiments/exp21_idsia.py; python experiments/fig_nano_real.py
+# crossover at three yaw-rate caps (2, 3, 4 rad/s): hypotheses and exact-model predictions were written to
+# results/exp22_crossover_caps_prediction.json BEFORE these flights were run (the committed file is the registration;
+# re-running the prediction script reproduces its numbers but overwrites its timestamp). An earlier design, withdrawn
+# before any flight, is kept as results/exp22_crossover_caps_prediction_v0_superseded.json
+python experiments/exp22_crossover_caps_predict.py         # exact-model predictions and hypotheses H1-H4
+python experiments/exp22_crossover_caps.py 10              # 3 caps x 5 dropout lengths x hold/dither, 128 paired flights per cell
+python experiments/exp22_report.py; python experiments/fig_crossover_caps.py   # registered analysis (exp22_summary.json); figure crossover_caps
 # photoreal renders of the simulated scenes (Blender 4.5 LTS, CC0 Poly Haven assets, Menagerie Crazyflie mesh)
 python experiments/render_assets_fetch.py; python experiments/export_scenes.py
 blender -b -P experiments/blender_render.py -- <env> 192 1600 900          # per environment: lab warehouse forest urban shoreline

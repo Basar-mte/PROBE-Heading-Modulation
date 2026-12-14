@@ -1,0 +1,124 @@
+{
+ "created_utc": "2026-12-14T17:55:39.599781+00:00",
+ "A_deg": 90.0,
+ "nominal": {
+  "q": 0.0025,
+  "se": 0.085,
+  "tau": 5.0,
+  "sb": 0.03,
+  "se0": 0.03
+ },
+ "design": {
+  "t0": 14.0,
+  "N": 128,
+  "mults": [
+   0.75,
+   1.0,
+   1.5,
+   2.0,
+   3.0
+  ],
+  "caps": [
+   2.0,
+   3.0,
+   4.0
+  ],
+  "seed": 31,
+  "wind": {
+   "mean_speed": 1.5,
+   "sigma_g": 0.15,
+   "tau_w": 4.0
+  }
+ },
+ "caps": {
+  "2.0": {
+   "omega": 1.2732395447351628,
+   "period": 4.934802200544679,
+   "T_star": 6.615242860708083,
+   "T_star_periods": 1.3405284734569352
+  },
+  "3.0": {
+   "omega": 1.909859317102744,
+   "period": 3.289868133696453,
+   "T_star": 4.4768285738053875,
+   "T_star_periods": 1.3607927101854023
+  },
+  "4.0": {
+   "omega": 2.5464790894703255,
+   "period": 2.4674011002723395,
+   "T_star": 3.4076214303540415,
+   "T_star_periods": 1.3810569469138703
+  }
+ },
+ "cells": {
+  "2.0|0.75": {
+   "pred_rel": 9.533345081946297,
+   "T_center": 3.7011016504085092
+  },
+  "2.0|1.0": {
+   "pred_rel": 1.6917167022222124,
+   "T_center": 4.934802200544679
+  },
+  "2.0|1.5": {
+   "pred_rel": -13.91246814734024,
+   "T_center": 7.4022033008170185
+  },
+  "2.0|2.0": {
+   "pred_rel": -23.76943462173877,
+   "T_center": 9.869604401089358
+  },
+  "2.0|3.0": {
+   "pred_rel": -34.008640219986994,
+   "T_center": 14.804406601634037
+  },
+  "3.0|0.75": {
+   "pred_rel": 9.976230913472639,
+   "T_center": 2.4674011002723395
+  },
+  "3.0|1.0": {
+   "pred_rel": 3.0796235933497673,
+   "T_center": 3.289868133696453
+  },
+  "3.0|1.5": {
+   "pred_rel": -10.648397126896391,
+   "T_center": 4.934802200544679
+  },
+  "3.0|2.0": {
+   "pred_rel": -19.811302380571217,
+   "T_center": 6.579736267392906
+  },
+  "3.0|3.0": {
+   "pred_rel": -30.68480432129228,
+   "T_center": 9.869604401089358
+  },
+  "4.0|0.75": {
+   "pred_rel": 9.6191496288621,
+   "T_center": 1.8505508252042546
+  },
+  "4.0|1.0": {
+   "pred_rel": 3.6425026654197445,
+   "T_center": 2.4674011002723395
+  },
+  "4.0|1.5": {
+   "pred_rel": -8.045179296220661,
+   "T_center": 3.7011016504085092
+  },
+  "4.0|2.0": {
+   "pred_rel": -16.195327931680804,
+   "T_center": 4.934802200544679
+  },
+  "4.0|3.0": {
+   "pred_rel": -26.96516977946173,
+   "T_center": 7.4022033008170185
+  }
+ },
+ "hypotheses": {
+  "H1": "Beyond the crossover: at 2 and 3 dither periods the dither lowers the mean settled drift against holding the course at every cap (one-sided paired sign-flip test, Holm-adjusted over these six cells, 0.05).",
+  "H2": "Before the crossover: at 0.75 and 1 dither period the dither does not significantly lower it at any cap (one-sided test for a reduction, unadjusted p > 0.05 in all six cells), and at 0.75 periods it raises it (point estimate > 0) at every cap.",
+  "H3": "The crossover is fixed in dither periods, not in seconds: in each cap the sign of the change switches between 1 and 2 periods, so the crossover in seconds at 2 rad/s is about twice that at 4 rad/s.",
+  "H4": "Magnitude: the model's predicted change lies inside the 95% paired bootstrap interval of the flight change in at least 12 of the 15 cells (the drag channel makes measured effects somewhat smaller than the open-loop model, Section 5.4.1 of the manuscript)."
+ },
+ "analysis": "Relative change of the mean settled drift (dropout start to 1 s after the flow returns), dither against hold, per cell, with a 95% paired percentile bootstrap interval of the ratio of means (10000 resamples) and a one-sided paired sign-flip permutation test for a reduction.",
+ "revised_utc": "2026-12-14T17:55:55.398232+00:00",
+ "revision_note": "H2 restated before any flight: the model predicts only +2 to +4 % at 1 period, so 'no significant reduction' replaces 'point estimate >= 0' there."
+}
