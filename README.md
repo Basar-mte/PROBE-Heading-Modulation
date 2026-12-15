@@ -109,6 +109,8 @@ python experiments/exp20_nanobench.py; python experiments/exp21_idsia.py; python
 python experiments/exp22_crossover_caps_predict.py         # exact-model predictions and hypotheses H1-H4
 python experiments/exp22_crossover_caps.py 10              # 3 caps x 5 dropout lengths x hold/dither, 128 paired flights per cell
 python experiments/exp22_report.py; python experiments/fig_crossover_caps.py   # registered analysis (exp22_summary.json); figure crossover_caps
+# comparison with related work: each family's principle against the reciprocating turn on the same 192 flights
+python experiments/compare_families.py                     # results/compare_families.json
 # photoreal renders of the simulated scenes (Blender 4.5 LTS, CC0 Poly Haven assets, Menagerie Crazyflie mesh)
 python experiments/render_assets_fetch.py; python experiments/export_scenes.py
 blender -b -P experiments/blender_render.py -- <env> 192 1600 900          # per environment: lab warehouse forest urban shoreline
