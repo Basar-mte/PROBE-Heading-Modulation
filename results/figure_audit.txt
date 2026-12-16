@@ -557,3 +557,208 @@ physics: 6 issue(s)
     clipped: '0.5'
     clipped: '1.0'
     clipped: '1.5'
+nanobench: OK
+nanobench: OK
+nano_real: 1 issue(s)
+    clipped: 'specific force (m/s²)'
+nano_real: 1 issue(s)
+    clipped: 'specific force (m/s²)'
+architecture: 15 issue(s)
+    clipped: '0'
+    clipped: '1'
+    clipped: '2'
+    clipped: '3'
+    clipped: '4'
+    clipped: '5'
+    clipped: '6'
+    clipped: '7'
+    clipped: '0.0'
+    clipped: '0.5'
+    clipped: '1.0'
+    clipped: '1.5'
+    clipped: '2.0'
+    clipped: '2.5'
+    clipped: '3.0'
+flowcharts: 19 issue(s)
+    clipped: '0'
+    clipped: '1'
+    clipped: '2'
+    clipped: '3'
+    clipped: '4'
+    clipped: '5'
+    clipped: '6'
+    clipped: '7'
+    clipped: '0.0'
+    clipped: '0.5'
+    clipped: '1.0'
+    clipped: '1.5'
+    clipped: '2.0'
+    clipped: '2.5'
+    clipped: '3.0'
+    clipped: '3.5'
+    clipped: '4.0'
+    clipped: '4.5'
+    clipped: 'next tick'
+physics: 6 issue(s)
+    clipped: '−1.0'
+    clipped: '−0.5'
+    clipped: '0.0'
+    clipped: '0.5'
+    clipped: '1.0'
+    clipped: '1.5'
+identifiability: OK
+direction_law: OK
+frequency: OK
+recoverability: OK
+carousel: OK
+optimal_carousel: OK
+carousel_flight: OK
+euroc: OK
+nano_real: OK
+factorial: OK
+where_pays: OK
+envs_pos: OK
+tail: OK
+crossover: OK
+pareto: 1 issue(s)
+    overlap: 'spin' / 'reciprocating'
+pareto: OK
+pareto: OK
+pareto: OK
+pareto: OK
+spectrum: 5 issue(s)
+    overlap: '0' / '0'
+    overlap: '2' / '2'
+    overlap: '4' / '4'
+    overlap: '6' / '6'
+    overlap: '8' / '8'
+convergence: OK
+step_drift_sensitivity: OK
+crossover_caps: OK
+crossover_caps: OK
+heading_physics: 6 issue(s)
+    clipped: '−1.0'
+    clipped: '−0.5'
+    clipped: '0.0'
+    clipped: '0.5'
+    clipped: '1.0'
+    overlap: 'rotor drag $-k(\mathbf{v}-\m' / 'bias $\mathbf{b}$'
+heading_physics: 6 issue(s)
+    clipped: '−1.0'
+    clipped: '−0.5'
+    clipped: '0.0'
+    clipped: '0.5'
+    clipped: '1.0'
+    clipped: '(d) turning averages body-fi'
+heading_physics: 5 issue(s)
+    clipped: '−1.0'
+    clipped: '−0.5'
+    clipped: '0.0'
+    clipped: '0.5'
+    clipped: '1.0'
+heading_physics: 14 issue(s)
+    clipped: '−1'
+    clipped: '0'
+    clipped: '1'
+    clipped: '−1.0'
+    clipped: '−0.5'
+    clipped: '0.0'
+    clipped: '0.5'
+    clipped: '1.0'
+    clipped: '−1'
+    clipped: '0'
+    clipped: '1'
+    clipped: '−1'
+    clipped: '0'
+    clipped: '1'
+heading_physics: 14 issue(s)
+    clipped: '−1'
+    clipped: '0'
+    clipped: '1'
+    clipped: '−1.0'
+    clipped: '−0.5'
+    clipped: '0.0'
+    clipped: '0.5'
+    clipped: '1.0'
+    clipped: '−1'
+    clipped: '0'
+    clipped: '1'
+    clipped: '−1'
+    clipped: '0'
+    clipped: '1'
+heading_physics: 18 issue(s)
+    clipped: '−1'
+    clipped: '0'
+    clipped: '1'
+    clipped: '−1.0'
+    clipped: '−0.5'
+    clipped: '0.0'
+    clipped: '0.5'
+    clipped: '1.0'
+    clipped: '−1'
+    clipped: '0'
+    clipped: '1'
+    overlap: 'sum' / '0.0'
+    clipped: '−1'
+    clipped: '0'
+    clipped: '1'
+    clipped: '−1'
+    clipped: '0'
+    clipped: '1'
+heading_physics: 18 issue(s)
+    clipped: '−1'
+    clipped: '0'
+    clipped: '1'
+    clipped: '−1.0'
+    clipped: '−0.5'
+    clipped: '0.0'
+    clipped: '0.5'
+    clipped: '1.0'
+    clipped: '−1'
+    clipped: '0'
+    clipped: '1'
+    overlap: 'sum' / '0.0'
+    clipped: '−1'
+    clipped: '0'
+    clipped: '1'
+    clipped: '−1'
+    clipped: '0'
+    clipped: '1'
+heading_physics: 18 issue(s)
+    clipped: '−1'
+    clipped: '0'
+    clipped: '1'
+    clipped: '−1.0'
+    clipped: '−0.5'
+    clipped: '0.0'
+    clipped: '0.5'
+    clipped: '1.0'
+    clipped: '−1'
+    clipped: '0'
+    clipped: '1'
+    overlap: 'sum' / '0.0'
+    clipped: '−1'
+    clipped: '0'
+    clipped: '1'
+    clipped: '−1'
+    clipped: '0'
+    clipped: '1'
+heading_physics: 18 issue(s)
+    clipped: '−1'
+    clipped: '0'
+    clipped: '1'
+    clipped: '−1.0'
+    clipped: '−0.5'
+    clipped: '0.0'
+    clipped: '0.5'
+    clipped: '1.0'
+    clipped: '−1'
+    clipped: '0'
+    clipped: '1'
+    overlap: 'sum' / '0.0'
+    clipped: '−1'
+    clipped: '0'
+    clipped: '1'
+    clipped: '−1'
+    clipped: '0'
+    clipped: '1'

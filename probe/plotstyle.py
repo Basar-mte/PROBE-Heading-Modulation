@@ -40,8 +40,16 @@ DIV = LinearSegmentedColormap.from_list("div", ["#2a78d6", "#e6e5e1", "#eb6834"]
 
 def setup():
     mpl.rcParams.update({
-        "font.family": "sans-serif",
-        "font.sans-serif": ["Arial", "Helvetica", "DejaVu Sans"],
+        # all figure text in Times New Roman, matching the manuscript; maths letters in Times New Roman,
+        # symbols missing from it fall back to STIX (a Times-compatible maths font)
+        "font.family": "serif",
+        "font.serif": ["Times New Roman", "Times", "STIXGeneral", "DejaVu Serif"],
+        "mathtext.fontset": "custom",
+        "mathtext.rm": "Times New Roman",
+        "mathtext.it": "Times New Roman:italic",
+        "mathtext.bf": "Times New Roman:bold",
+        "mathtext.sf": "Times New Roman",
+        "mathtext.fallback": "stix",
         "font.size": 8,
         "axes.titlesize": 8.5,
         "axes.labelsize": 8,
