@@ -5,7 +5,7 @@ summed over a flight. Also path RMS, heading RMS and the task cost (minus the re
 manuscript: paired per episode, ratio-of-means bootstrap (10 000) for relative changes, sign-flip permutation
 test, Holm within each family.
 
-Writes paper/tab_factorial.tex, paper/tab_stats_pos.tex, paper/tab_envs_pos.tex, paper/tab_robust_pos.tex,
+Writes results/tex/tab_factorial.tex, results/tex/tab_stats_pos.tex, results/tex/tab_envs_pos.tex, results/tex/tab_robust_pos.tex,
 results/exp11_summary.json and figures factorial.{pdf,png}, where_pays.{pdf,png}, envs_pos.{pdf,png}."""
 import sys, os, json
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
@@ -19,7 +19,8 @@ from probe.stats import signflip_p, holm
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 EV = os.path.join(ROOT, "results", "eval")
 FIG = os.path.join(ROOT, "figures")
-PAPER = os.path.join(ROOT, "paper")
+PAPER = os.path.join(ROOT, "results", "tex")  # generated LaTeX fragments
+os.makedirs(PAPER, exist_ok=True)
 NB = 10000
 KEY = "drift_settled"
 CODES = {}

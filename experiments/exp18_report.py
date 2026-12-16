@@ -1,6 +1,6 @@
 """Analysis of the strengthening runs (exploratory): reproduction, robustness of the theory-derived carousels, the
 leakage-free reciprocating turn, the flight-level oracle bound and the onboard cost. Writes results/exp18_summary.json and
-paper_ast/tab_robust_carousel.tex."""
+results/tex/tab_robust_carousel.tex."""
 import os, sys, json, math
 import numpy as np
 
@@ -123,5 +123,6 @@ setting & & dither & spin & recip. & balanced recip. & recip. & balanced recip. 
 \end{tabular}
 \end{table*}
 """
-    open(os.path.join(ROOT, "paper_ast", "tab_robust_carousel.tex"), "w", encoding="utf-8").write(tex)
-    print("wrote results/exp18_summary.json and paper_ast/tab_robust_carousel.tex")
+    os.makedirs(os.path.join(ROOT, "results", "tex"), exist_ok=True)
+    open(os.path.join(ROOT, "results", "tex", "tab_robust_carousel.tex"), "w", encoding="utf-8").write(tex)
+    print("wrote results/exp18_summary.json and results/tex/tab_robust_carousel.tex")

@@ -1,7 +1,7 @@
 """Statistics, tables and figures for the component ablations, the continuous-carouselling baseline and the
 robustness sweep (experiments/exp10_ablations.py), plus the main-metrics comparison figure.
 
-Writes paper/tab_ablation.tex, paper/tab_robust.tex, results/exp10_summary.json,
+Writes results/tex/tab_ablation.tex, results/tex/tab_robust.tex, results/exp10_summary.json,
 figures/main_metrics.{pdf,png} and figures/ablation.{pdf,png}.
 Protocol as in Section stats of the manuscript: paired per episode, percentile bootstrap (10 000), sign-flip
 permutation test, Holm within each family; relative changes use a paired bootstrap of the ratio of means."""
@@ -16,7 +16,8 @@ from probe.stats import signflip_p, holm, mde
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 EV = os.path.join(ROOT, "results", "eval")
 FIG = os.path.join(ROOT, "figures")
-PAPER = os.path.join(ROOT, "paper")
+PAPER = os.path.join(ROOT, "results", "tex")  # generated LaTeX fragments
+os.makedirs(PAPER, exist_ok=True)
 NB = 10000
 CODES = set()
 

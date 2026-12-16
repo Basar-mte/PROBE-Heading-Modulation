@@ -1,4 +1,4 @@
-"""Write the real-data validation subsection (paper_ast/s6b_euroc.tex) from results/exp19_euroc.json, so the text always
+"""Write the real-data validation subsection (results/tex/s6b_euroc.tex) from results/exp19_euroc.json, so the text always
 matches the analysed flights. The carouselling law's slope depends on each flight's own bias, so the text reports the
 per-flight fits and the pooled fit normalised by each flight's ground-truth bias (see exp19_euroc.py)."""
 import os, json
@@ -91,5 +91,6 @@ These are a larger vehicle's real errors, in still air, with incidental headings
 \label{{fig:euroc}}
 \end{{figure*}}
 """
-open(os.path.join(ROOT, "paper_ast", "s6b_euroc.tex"), "w", encoding="utf-8").write(tex)
+os.makedirs(os.path.join(ROOT, "results", "tex"), exist_ok=True)
+open(os.path.join(ROOT, "results", "tex", "s6b_euroc.tex"), "w", encoding="utf-8").write(tex)
 print(tex)

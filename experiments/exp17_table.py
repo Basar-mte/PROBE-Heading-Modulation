@@ -1,4 +1,4 @@
-"""LaTeX table of the pre-registered optimal-carousel experiment from results/exp17_summary.json -> paper_ast/tab_carousel.tex."""
+"""LaTeX table of the pre-registered optimal-carousel experiment from results/exp17_summary.json -> results/tex/tab_carousel.tex."""
 import os, json
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 s = json.load(open(os.path.join(ROOT, "results", "exp17_summary.json")))
@@ -60,5 +60,6 @@ tex = r"""\begin{table*}[t]\centering
 \end{tabular}
 \end{table*}
 """
-open(os.path.join(ROOT, "paper_ast", "tab_carousel.tex"), "w", encoding="utf-8").write(tex)
+os.makedirs(os.path.join(ROOT, "results", "tex"), exist_ok=True)
+open(os.path.join(ROOT, "results", "tex", "tab_carousel.tex"), "w", encoding="utf-8").write(tex)
 print(tex)

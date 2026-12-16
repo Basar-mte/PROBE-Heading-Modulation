@@ -14,6 +14,6 @@ python experiments/fig_schematics.py
 python experiments/fig_snaps.py
 python experiments/summarize_results.py > results/summary.txt 2>&1
 python experiments/stats_report.py > results/stats_report.txt 2>&1
-bash paper/build.sh
+[ -f Manuscript/tools/build.py ] && python Manuscript/tools/build.py   # manuscript and supplement, if present
 set +x
 echo "finalize done"

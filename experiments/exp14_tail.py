@@ -6,7 +6,7 @@ Exploratory part (same estimator, data already seen): main held-out seeds 777-77
 environments and the robustness settings.
 
 CVaR_alpha of a per-flight quantity = mean of its ceil((1 - alpha) n) largest values (alpha = 0 gives the mean).
-Writes results/exp14_tail.json, paper/tab_tail.tex and figures/tail.{pdf,png}.
+Writes results/exp14_tail.json, results/tex/tab_tail.tex and figures/tail.{pdf,png}.
 """
 import os, sys, json, math
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
@@ -163,7 +163,8 @@ for sname, v in expl.items():
 
 
 # ------------------------------------------------------------------------------------- table and figure
-PAPER = os.path.join(ROOT, "paper")
+PAPER = os.path.join(ROOT, "results", "tex")  # generated LaTeX fragments
+os.makedirs(PAPER, exist_ok=True)
 LAB = {"confirm": "confirmatory, seeds 781--782 (pre-registered)", "main": "main, seeds 777--778", "fresh": "fresh, seeds 779--780",
        "sig0.3": r"$\sigma=0.3$", "sig0.8": r"$\sigma=0.8$", "klo": r"$k\in[0.12,0.18]$", "khi": r"$k\in[0.45,0.60]$",
        "lab": "indoor arena", "warehouse": "warehouse", "forest": "forest", "urban": "urban canyon", "shoreline": "shoreline"}
@@ -216,4 +217,4 @@ for ax, l in zip(axes, "abc"):
 handles = [Line2D([], [], color=c, lw=1.3, label=n.replace("dither 120", "dither 120°")) for n, c in COL.items()]
 ps.bottom_legend(fig, handles=handles, labels=[h.get_label() for h in handles], ncol=4, y=0.0, fontsize=6.5)
 ps.save(fig, "tail", os.path.join(ROOT, "figures"))
-print("wrote paper/tab_tail.tex and figures/tail")
+print("wrote results/tex/tab_tail.tex and figures/tail")

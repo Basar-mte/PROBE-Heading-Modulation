@@ -2,11 +2,7 @@
 __pycache__/
 *.pyc
 
-# LaTeX build logs
-paper/*.log
-paper_ast/*.log
-
-# Archives (duplicates of the submission_AST/ folders)
+# Zip archives (Overleaf upload zips and other copies)
 *.zip
 
 # Third-party dataset: fetch with experiments/euroc_fetch.py (see README)
@@ -17,7 +13,8 @@ data/nanobench/
 # Third-party dataset: IDSIA nano-drone benchmark (see experiments/exp21_idsia.py for the download commands)
 data/idsia/
 
-# Manuscript (not published in this repository)
-paper/
-paper_ast/
-submission_AST/
+# Manuscript and supplement (LaTeX sources for Overleaf; not published in this repository)
+Manuscript/
+
+# LaTeX fragments written by the report scripts
+results/tex/

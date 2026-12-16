@@ -1,11 +1,12 @@
 """Generate the policy and environment tables of the manuscript from the evaluation files.
-Writes paper/tab_policies.tex and paper/tab_envs.tex; a missing result is printed as a red pending mark."""
+Writes results/tex/tab_policies.tex and results/tex/tab_envs.tex; a missing result is printed as a red pending mark."""
 import sys, os, json, glob
 import numpy as np
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 EV = os.path.join(ROOT, "results", "eval")
-PAPER = os.path.join(ROOT, "paper")
+PAPER = os.path.join(ROOT, "results", "tex")  # generated LaTeX fragments
+os.makedirs(PAPER, exist_ok=True)
 PEND = r"\tbd{}"
 
 

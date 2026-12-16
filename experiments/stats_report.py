@@ -7,7 +7,7 @@ Families (Holm-Bonferroni within each, alpha = 0.05):
   C  each environment, each probing policy against never probing
   D  ablations of the learned residual (single seed) against the full residual policy, seed 0
 Learned policies with several seeds use a two-level bootstrap (seeds x episodes).
-Writes results/stats_report.json and paper/tab_stats_*.tex.
+Writes results/stats_report.json and results/tex/tab_stats_*.tex.
 """
 import os, sys, json, glob
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
@@ -16,7 +16,8 @@ from probe.stats import paired_summary, hierarchical_diff, holm, bootstrap_ci
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 EV = os.path.join(ROOT, "results", "eval")
-PAPER = os.path.join(ROOT, "paper")
+PAPER = os.path.join(ROOT, "results", "tex")  # generated LaTeX fragments
+os.makedirs(PAPER, exist_ok=True)
 METRICS = [("drift_total", "drift (m)"), ("path_rms", "path RMS (m)"), ("yaw_dev_rms_deg", "heading (deg)")]
 
 

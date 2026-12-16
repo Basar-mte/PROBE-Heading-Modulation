@@ -2,7 +2,7 @@
 
 R0 reproduction; corridor family C1-C3 (Holm over six tests) and C4; mixed-domain family M1-M3 (Holm over three) and
 M4; price/tail family P1 (spin, recip), P3 (Holm over three) and P2; S1 (two comparisons, Holm); L1.
-Writes results/exp17_summary.json and paper_ast/tab_carousel.tex.
+Writes results/exp17_summary.json and results/tex/tab_carousel.tex.
 """
 import os, sys, json, math
 import numpy as np

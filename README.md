@@ -30,8 +30,11 @@ environments.
 | `probe/textures.py` | procedural textures (concrete, asphalt, leaf litter, sand, water, ...) |
 | `experiments/` | exp1 (information), exp2 (estimator Monte Carlo), exp3 (map), training, evaluation, motifs, renders, figure scripts |
 | `tests/` | simulator acceptance tests, estimator smoke test, MuJoCo cross-check, drift scenarios |
-| `results/` | JSON / NPZ result files and logs |
+| `results/` | JSON / NPZ result files and logs; `results/tex/` holds LaTeX tables written by the report scripts (not tracked) |
 | `figures/` | publication figures (PDF + PNG) and `snaps/` renders |
+| `assets/` | render assets for the photoreal scene figures |
+| `docs/` | research direction and execution plan written at the start of the project |
+| `Manuscript/` | manuscript and supplement as two Overleaf projects, with `tools/build.py` (local only, not tracked) |
 
 ## Reproduce
 
@@ -117,8 +120,9 @@ blender -b -P experiments/blender_render.py -- <env> 192 1600 900          # per
 python experiments/fig_photoreal_envs.py; python experiments/fig_architecture.py
 ```
 
-The manuscript is not part of this repository. Scripts that write LaTeX tables or text (`exp17_table.py`,
-`exp19_text.py`) create a local `paper_ast/` folder.
+The manuscript is not part of this repository. Scripts that write LaTeX tables or text (`exp10_report.py`,
+`exp11_report.py`, `exp14_tail.py`, `exp17_table.py`, `exp18_report.py`, `exp19_text.py`, `make_tables.py`,
+`stats_report.py`) write them to `results/tex/`.
 
 Training runs take hours on a CPU; `results/rl/<tag>/agent.pt` is saved every epoch and any checkpoint can be evaluated.
 Every evaluation file records a fingerprint of the simulation core (`code` field); `stats_report.py` warns when compared files differ.
